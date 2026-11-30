@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { site } from "../site";
 import { ArrowRightIcon } from "./icons";
 
 export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
@@ -33,7 +34,7 @@ export function AuditButton({
   children = "Get my free audit",
   arrow = false,
   className = "",
-  href = "#audit",
+  href = site.auditHref,
 }: {
   children?: ReactNode;
   arrow?: boolean;
@@ -65,12 +66,12 @@ export function SectionHead({
   const center = align === "center";
   return (
     <div
-      className={`flex max-w-[781px] flex-col gap-[14px] ${center ? "items-center text-center" : "items-start"}`}
+      className={`flex max-w-[781px] flex-col gap-[14px] ${center ? "items-start text-left md:items-center md:text-center" : "items-start"}`}
     >
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
       <h2 className="h2">{title}</h2>
       {lead && (
-        <p className="max-w-[761px] text-[16px] leading-[1.55] text-body sm:text-[18px] sm:leading-[27.9px]">
+        <p className="max-w-[761px] text-pretty text-[16px] leading-[1.55] text-body sm:text-[18px] sm:leading-[27.9px]">
           {lead}
         </p>
       )}

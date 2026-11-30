@@ -43,7 +43,7 @@ function Chart() {
           <img alt="" className="block size-full max-w-none" src={img("f6464")} />
         </div>
       </div>
-      <p className="absolute inset-[42.69%_2.24%_51.43%_83%] text-right text-[13.6px] text-body">
+      <p className="absolute right-[2.24%] top-[35%] whitespace-nowrap sm:top-[42.69%] text-right text-[10px] leading-none text-body sm:text-[13.6px]">
         Your break-even CAC
       </p>
       <div className="absolute inset-[26.92%_2.22%_15.38%_4.45%]">
@@ -74,10 +74,10 @@ function Chart() {
           <img alt="" className="block size-full max-w-none" src={img("db9f4")} />
         </div>
       </div>
-      <p className="absolute inset-[91.15%_90.03%_2.97%_4.45%] text-[13.6px] text-subtle">Month 1</p>
-      <p className="absolute inset-[91.15%_58.71%_2.97%_35.56%] text-[13.6px] text-subtle">Month 2</p>
-      <p className="absolute inset-[91.15%_27.6%_2.97%_66.67%] text-[13.6px] text-subtle">Month 3</p>
-      <p className="absolute inset-[91.15%_2.29%_2.97%_93.89%] text-right text-[13.6px] text-subtle">Scale</p>
+      <p className="absolute inset-[91.15%_90.03%_2.97%_4.45%] whitespace-nowrap text-[10px] leading-none text-subtle sm:text-[13.6px]">Month 1</p>
+      <p className="absolute inset-[91.15%_58.71%_2.97%_35.56%] whitespace-nowrap text-[10px] leading-none text-subtle sm:text-[13.6px]">Month 2</p>
+      <p className="absolute inset-[91.15%_27.6%_2.97%_66.67%] whitespace-nowrap text-[10px] leading-none text-subtle sm:text-[13.6px]">Month 3</p>
+      <p className="absolute right-[2.29%] top-[91.15%] text-right whitespace-nowrap text-[10px] leading-none text-subtle sm:text-[13.6px]">Scale</p>
     </div>
   );
 }
@@ -85,7 +85,7 @@ function Chart() {
 function Chip({ children, className = "", dark = false }: { children: React.ReactNode; className?: string; dark?: boolean }) {
   return (
     <div
-      className={`absolute z-10 hidden transition-transform duration-300 hover:-translate-y-1 items-center gap-[10px] rounded-[14px] text-[14px] font-medium lg:flex ${
+      className={`absolute z-10 hidden whitespace-nowrap transition-transform duration-300 hover:-translate-y-1 items-center gap-[10px] rounded-[14px] text-[14px] font-medium min-[1100px]:flex ${
         dark
           ? "bg-ink px-[14px] py-[10px] text-white shadow-[0_12px_15px_rgba(23,23,23,0.25)]"
           : "border border-[rgba(18,18,18,0.04)] bg-white px-[15px] py-[11px] text-ink shadow-[0_12px_15px_rgba(23,23,23,0.1)]"
@@ -116,10 +116,10 @@ export default function Hero() {
 
       <Header />
 
-      <div className="relative mx-auto mt-[68px] flex max-w-[1000px] flex-col items-center">
-        <div className="glass flex h-[33px] items-center gap-2 rounded-full px-[15px] text-[13px] font-medium text-ink sm:text-[14px]">
-          <span className="size-[8px] rounded-[4px] bg-brand" />
-          For growing brands spending $500 a month on ads
+      <div className="relative mx-auto mt-[82px] flex max-w-[1000px] flex-col items-center">
+        <div className="glass flex min-h-[33px] items-center gap-2 rounded-[20px] px-[15px] py-[6px] text-[12.5px] font-medium text-ink sm:rounded-full sm:py-0 sm:text-[14px]">
+          <span className="size-[8px] shrink-0 rounded-[4px] bg-brand" />
+          For growing brands spending Rs 2L+ a month on ads
         </div>
 
         <h1 className="mt-[26px] text-center font-display text-[44px] font-extrabold leading-[1.02] tracking-[-1.5px] text-ink sm:text-[64px] md:text-[80px] md:leading-[81.6px] md:tracking-[-2.8px]">
@@ -134,15 +134,16 @@ export default function Hero() {
 
         <form
           id="audit"
-          className="mt-[26px] flex w-full max-w-[760px] flex-col gap-3 rounded-[36px] border border-white bg-white p-[9px] shadow-[0_18px_22px_-6px_rgba(32,28,24,0.2),0_2px_2px_rgba(32,28,24,0.04)] sm:h-[72px] sm:flex-row sm:items-center sm:gap-3 sm:pl-[25px]"
+          action="/thank-you" method="get"
+          className="mt-[26px] flex w-full max-w-[760px] flex-col gap-3 rounded-[25px] border border-white bg-white p-[9px] shadow-[0_18px_22px_-6px_rgba(32,28,24,0.2),0_2px_2px_rgba(32,28,24,0.04)] sm:h-[72px] sm:flex-row sm:items-center sm:gap-3 sm:pl-[25px]"
         >
           <SearchIcon size={20} className="hidden shrink-0 text-[#757575] sm:block" />
           <input
             type="text"
             inputMode="url"
             placeholder="Enter your website, e.g. yourbrand.com"
-            aria-label="Your website"
-            className="min-w-0 flex-1 bg-transparent px-4 py-3 text-[17px] text-ink outline-none placeholder:text-[#757575] sm:px-0"
+            name="site" aria-label="Your website"
+            className="min-w-0 flex-1 bg-transparent px-4 py-3 text-[15px] text-ink outline-none sm:text-[17px] placeholder:text-[#757575] sm:px-0"
           />
           <button
             type="submit"
@@ -154,7 +155,7 @@ export default function Hero() {
         </form>
 
         <ul className="mt-[26px] flex flex-wrap items-center justify-center gap-x-[22px] gap-y-2 text-[15px] text-body">
-          {["20-point ad account audit", "3 ad concepts you can run", "5 founding spots open"].map((t) => (
+          {["20-point ad account audit", "3 ad concepts you can run", "3 no-fee project places this month"].map((t) => (
             <li key={t} className="flex items-center gap-[7px]">
               <CheckCircle size={20} fill="#22c55e" />
               {t}
@@ -178,7 +179,7 @@ export default function Hero() {
               </div>
             </div>
             <Chart />
-            <p className="mt-2 text-[12px] text-subtle">Illustration of the goal, not client data.</p>
+            <p className="mt-3 text-[12px] text-subtle sm:mt-2">Illustration of the goal, not client data.</p>
           </div>
 
           <Chip className="-left-[36px] top-[160px]">
@@ -187,7 +188,7 @@ export default function Hero() {
             </span>
             Conversions API live
           </Chip>
-          <Chip className="left-[782px] top-[104px]">
+          <Chip className="-right-[40px] top-[104px]">
             <span className="flex gap-[6px]">
               <span className="h-[24px] w-[18px] rounded-[5px]" style={{ backgroundImage: "linear-gradient(160deg,#ffd9c7,#ff4d00)" }} />
               <span className="h-[24px] w-[18px] rounded-[5px]" style={{ backgroundImage: "linear-gradient(160deg,#fff0d6,#ff9a6b)" }} />
@@ -195,7 +196,7 @@ export default function Hero() {
             </span>
             New creatives every week
           </Chip>
-          <Chip dark className="left-[743px] top-[360px]">
+          <Chip dark className="right-[49px] top-[360px]">
             <TrendingDownIcon size={18} className="text-brand" />
             CAC under break-even
           </Chip>

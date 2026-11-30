@@ -14,18 +14,18 @@ const levers = [
 export default function Levers() {
   return (
     <section className={`${container} pt-[72px] md:pt-[112px]`}>
-      <div className="flex justify-center">
+      <div className="flex justify-start [&_h2]:[text-wrap:balance] max-sm:[&>div]:items-start max-sm:[&>div]:text-left sm:justify-center">
         <SectionHead
           eyebrow="More ways to lower CAC"
           title="Extra levers, once the basics are working"
           lead="Added when your account is ready for them. Each one is scoped on your audit call."
         />
       </div>
-      <ul className="mt-[44px] flex flex-wrap justify-center gap-4 lg:justify-start">
+      <ul className="[scrollbar-width:none] [&::-webkit-scrollbar]:hidden -mx-5 mt-[44px] scroll-px-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-8 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0">
         {levers.map(([icon, title, text]) => (
           <li
             key={title}
-            className="flex w-full flex-col gap-[12px] rounded-[20px] border border-line bg-white px-6 py-[25px] shadow-[0_18px_22px_-6px_rgba(32,28,24,0.2),0_2px_2px_rgba(32,28,24,0.04)] sm:w-[calc(50%-8px)] lg:w-[268px] lg:min-h-[212px]"
+            className="flex w-full flex-col gap-[12px] rounded-[20px] border border-line bg-white px-6 py-[25px] shadow-[0_18px_22px_-6px_rgba(32,28,24,0.2),0_2px_2px_rgba(32,28,24,0.04)] w-[78%] max-w-[300px] shrink-0 snap-start sm:w-[calc(50%-8px)] sm:max-w-none sm:shrink lg:w-[calc((100%-48px)/4)]"
           >
             <span className="flex size-[46px] items-center justify-center rounded-[12px] bg-peach-50">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -36,9 +36,14 @@ export default function Levers() {
           </li>
         ))}
       </ul>
+      <p className="mt-1 flex items-center gap-1.5 text-[14px] text-secondary sm:hidden">
+        Swipe to see all {levers.length}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/img/services/arrow.svg" alt="" className="size-[14px] opacity-60" />
+      </p>
       <Link
         href="/studio"
-        className="mt-4 flex flex-col gap-4 rounded-[20px] border border-line bg-white px-[25px] py-[21px] sm:flex-row sm:items-center sm:justify-between"
+        className="mt-6 sm:mt-4 flex flex-col gap-4 rounded-[20px] border border-line bg-white px-[25px] py-[21px] sm:flex-row sm:items-center sm:justify-between"
       >
         <div className="flex items-center gap-[14px]">
           <span className="flex size-[46px] shrink-0 items-center justify-center rounded-[12px] bg-[#ede8fa]">

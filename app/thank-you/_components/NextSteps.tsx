@@ -32,7 +32,7 @@ const plans: Plan[] = [
 
 export default function NextSteps() {
   return (
-    <section className="pt-[72px] lg:pt-[112px]">
+    <section className="pt-16 lg:pt-[112px]">
       <div className={container}>
         <div className="flex flex-col items-center gap-[15px] text-center">
           <Eyebrow>What happens next</Eyebrow>
@@ -40,7 +40,7 @@ export default function NextSteps() {
         </div>
         <div className="mt-11 grid gap-4 md:grid-cols-2">
           {plans.map((p) => (
-            <div key={p.tag} className="card-shadow flex flex-col gap-[14px] rounded-[20px] border border-line bg-white p-6 sm:p-[31px]">
+            <div key={p.tag} className="card-shadow flex flex-col gap-[14px] rounded-[20px] border border-line bg-white p-[28px] sm:p-[31px]">
               <div className="flex flex-col gap-3">
                 <span
                   className={`w-fit rounded-[11.5px] px-[10px] py-[4px] text-[12px] font-bold tracking-[1px] ${p.tagClass}`}

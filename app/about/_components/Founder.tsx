@@ -1,4 +1,8 @@
+import fs from "node:fs";
+import path from "node:path";
+import Image from "next/image";
 import Link from "next/link";
+import { site } from "../../site";
 import { Eyebrow, container } from "../../components/ui";
 
 const paras = [
@@ -7,12 +11,18 @@ const paras = [
   "CACwise is founder-led on purpose. We take a handful of brands at a time, and I lead every account personally.",
 ];
 
+const hasPhoto = fs.existsSync(path.join(process.cwd(), "public/img/about/founder.jpg"));
+
 export default function Founder() {
   return (
     <section className={`${container} pt-[72px] md:pt-[112px]`}>
-      <div className="flex flex-col gap-[40px] md:flex-row md:items-start md:gap-[48px]">
-        <div className="flex h-[360px] w-full shrink-0 items-center justify-center rounded-[28px] bg-[#e9e5dd] md:mt-[17px] md:h-[475px] md:w-[380px]">
-          <span className="text-[14px] font-medium text-muted">Add photo</span>
+      <div className="flex flex-col gap-[40px] md:flex-row md:items-start md:gap-[40px] lg:gap-[48px]">
+        <div className="relative flex h-[360px] w-full shrink-0 items-center justify-center overflow-hidden rounded-[28px] bg-[#e9e5dd] md:h-auto md:w-[300px] md:self-stretch lg:mt-[17px] lg:h-[475px] lg:self-start lg:w-[380px]">
+          {hasPhoto ? (
+            <Image src="/img/about/founder.jpg" alt="Arti Mahto, founder of CACwise" fill sizes="(min-width: 1024px) 380px, 100vw" className="object-cover" priority />
+          ) : (
+            <span aria-hidden className="font-display text-[96px] font-extrabold tracking-[-4px] text-ink/15">AM</span>
+          )}
         </div>
         <div className="flex flex-col items-start gap-[28px]">
           <div className="flex flex-col gap-[26px]">
@@ -29,13 +39,15 @@ export default function Founder() {
               Alongside growth, <span className="text-ink">CACwise Studio</span> designs and builds websites, apps, platforms and AI tools. Every project faces the same test: will it help you win customers for less?
             </p>
           </div>
-          <Link
-            href="#"
-            className="btn-light inline-flex rounded-[16px] px-[25.5px] pb-[18px] pt-[17px] text-[16px] leading-none"
-            style={{ fontWeight: 500 }}
-          >
-            Connect on LinkedIn
-          </Link>
+          {site.founderLinkedin && (
+            <Link
+              href={site.founderLinkedin}
+              className="btn-light inline-flex rounded-[16px] px-[25.5px] pb-[18px] pt-[17px] text-[16px] leading-none"
+              style={{ fontWeight: 500 }}
+            >
+              Connect on LinkedIn
+            </Link>
+          )}
         </div>
       </div>
     </section>

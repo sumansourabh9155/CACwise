@@ -1,11 +1,41 @@
 import Link from "next/link";
+import { site } from "../site";
 import { AuditButton, Logo } from "./ui";
 
-const columns = [
-  { title: "Growth", links: ["Paid ads", "Creative engine", "Tracking + analytics", "SEO, lifecycle + more"] },
-  { title: "Studio", links: ["Websites + stores", "Apps + platforms", "AI + automation", "UI/UX + brand"] },
-  { title: "Company", links: ["About", "Privacy policy"] },
-  { title: "Talk to us", links: ["hello@cacwise.com", "WhatsApp", "LinkedIn"] },
+const columns: { title: string; links: { label: string; href: string }[] }[] = [
+  {
+    title: "Growth",
+    links: [
+      { label: "Paid ads", href: "/services" },
+      { label: "Creative engine", href: "/services" },
+      { label: "Tracking + analytics", href: "/services" },
+      { label: "SEO, lifecycle + more", href: "/services" },
+    ],
+  },
+  {
+    title: "Studio",
+    links: [
+      { label: "Websites + stores", href: "/studio" },
+      { label: "Apps + platforms", href: "/studio" },
+      { label: "AI + automation", href: "/studio" },
+      { label: "UI/UX + brand", href: "/studio" },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      { label: "About", href: "/about" },
+      { label: "Privacy policy", href: "/privacy" },
+    ],
+  },
+  {
+    title: "Talk to us",
+    links: [
+      { label: site.email, href: `mailto:${site.email}` },
+      ...(site.whatsapp ? [{ label: "WhatsApp", href: site.whatsapp }] : []),
+      ...(site.linkedin ? [{ label: "LinkedIn", href: site.linkedin }] : []),
+    ],
+  },
 ];
 
 export default function Footer() {
@@ -33,7 +63,11 @@ export default function Footer() {
                 <p className="text-[12.5px] font-semibold uppercase tracking-[1.2px] text-ink">{c.title}</p>
                 <ul className="flex flex-col gap-[17px] text-[15px] leading-[21px] text-secondary">
                   {c.links.map((l) => (
-                    <li key={l}>{l}</li>
+                    <li key={l.label}>
+                      <Link href={l.href} className="transition-colors hover:text-ink">
+                        {l.label}
+                      </Link>
+                    </li>
                   ))}
                 </ul>
               </div>

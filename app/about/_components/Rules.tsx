@@ -9,11 +9,13 @@ const rules = [
 
 export default function Rules() {
   return (
-    <section className={`${container} flex flex-col items-center gap-[44px] pt-[72px] md:pt-[112px]`}>
-      <SectionHead eyebrow="What we believe" title="Four rules we run every account by" />
+    <section className={`${container} flex flex-col items-center gap-[32px] pt-[72px] md:gap-[44px] md:pt-[112px]`}>
+      <div className="flex w-full flex-col items-center max-md:items-stretch max-md:[&>div]:!items-start max-md:[&>div]:!text-left max-md:[&>div]:!max-w-none [&_h2]:text-balance [&_p]:text-pretty">
+        <SectionHead eyebrow="What we believe" title="Four rules we run every account by" />
+      </div>
       <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {rules.map((r) => (
-          <div key={r.title} className="card-shadow flex min-h-[288px] flex-col gap-[12px] rounded-[20px] border border-line bg-white p-[27px]">
+          <div key={r.title} className="card-shadow flex min-h-[288px] flex-col sm:min-h-0 lg:min-h-[288px] gap-[12px] rounded-[20px] border border-line bg-white p-[27px]">
             <div className="relative size-[46px] shrink-0 rounded-[12px] bg-peach-50">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={`/img/about/${r.icon}.svg`} alt="" className="absolute left-[12px] top-[12px] size-[22px]" />

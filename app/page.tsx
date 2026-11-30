@@ -6,7 +6,7 @@ import Hero from "./components/Hero";
 import {
   AlsoFrom,
   FitNotAFit,
-  FoundingOffer,
+  GiveBackOffer,
   FourPromises,
   SoundFamiliar,
   ThreeSteps,
@@ -21,7 +21,7 @@ export default function Home() {
       <FourFixes />
       <FourPromises />
       <FitNotAFit />
-      <FoundingOffer />
+      <GiveBackOffer />
       <AlsoFrom />
       <Faq />
       <Cta />

@@ -1,78 +1,116 @@
-/* eslint-disable @next/next/no-img-element */
-const L = (n: string) => `/img/leak/${n}.svg`;
+/**
+ * Card illustrations for the "four leaks" section.
+ * Hand-built (not exported from Figma) so each one is centred, fills its frame
+ * and uses the brand colours. All share one 216 × 120 canvas.
+ */
+const INK = "#171717";
+const ORANGE = "#ff4d00";
+const PEACH = "#ffc2a8";
 
-function Pic({ n, className, wrap }: { n: string; className: string; wrap?: string }) {
+function Frame({ children, label }: { children: React.ReactNode; label: string }) {
   return (
-    <div className={className}>
-      {wrap ? (
-        <div className={`absolute ${wrap}`}>
-          <img alt="" className="block size-full max-w-none" src={L(n)} />
-        </div>
-      ) : (
-        <img alt="" className="absolute inset-0 block size-full max-w-none" src={L(n)} />
-      )}
-    </div>
+    <svg
+      viewBox="0 0 216 120"
+      role="img"
+      aria-label={label}
+      className="block h-auto w-full overflow-hidden rounded-[14px] font-sans"
+    >
+      <rect width="216" height="120" fill="#faf6f1" />
+      {children}
+    </svg>
   );
 }
 
-/** 01 — Meta can't see all your sales */
+/** 01 — some orders never reach Meta */
 export function LeakOne() {
+  const ys = [24, 48, 72, 96];
+  const lost = new Set([24, 96]);
   return (
-    <div className="relative flex items-center gap-[0.28px] overflow-clip pb-[11.8px] pl-[12.85px] pr-[81.5px] pt-[11.8px]">
-      <Pic n="b551d" className="relative h-[67.265px] w-[7.822px] shrink-0" wrap="inset-[-1.35%_-11.62%]" />
-      <Pic n="a78dd" className="relative h-[54.539px] w-[62.575px] shrink-0" wrap="inset-[-1.53%_-0.58%]" />
-      <Pic n="2aa94" className="relative h-[32.724px] w-[34.64px] shrink-0" />
-      <Pic n="78ffc" className="absolute inset-[35%_58.1%_35%_10.62%]" wrap="inset-[-3.26%_-0.31%_-3.25%_-0.31%]" />
-      <Pic n="852b1" className="absolute inset-[28%_89.66%_28%_6.43%]" />
-      <Pic n="56db2" className="absolute inset-[28%_73.18%_28%_24.58%]" wrap="inset-[-2.73%_-24.41%]" />
-      <p className="absolute inset-[42%_44.83%_42.6%_45.95%] text-center text-[11.8px] font-bold text-white">Meta</p>
-    </div>
+    <Frame label="Four orders, two of them never reach Meta">
+      {ys.map((y) =>
+        lost.has(y) ? (
+          <g key={y}>
+            <line x1="52" y1={y} x2="88" y2={y + (60 - y) * 0.36} stroke="#cfc8bb" strokeWidth="1.5" strokeDasharray="3 3" />
+            <path d={`M92 ${y + (60 - y) * 0.36 - 4} l8 8 m0 -8 l-8 8`} stroke={ORANGE} strokeWidth="2.2" strokeLinecap="round" />
+          </g>
+        ) : (
+          <line key={y} x1="52" y1={y} x2="118" y2="60" stroke={ORANGE} strokeWidth="1.8" />
+        ),
+      )}
+      {ys.map((y) => (
+        <ellipse
+          key={`c${y}`}
+          cx="44"
+          cy={y}
+          rx="6.5"
+          ry="9"
+          fill={lost.has(y) ? "#faf6f1" : ORANGE}
+          stroke={lost.has(y) ? "#cfc8bb" : ORANGE}
+          strokeWidth="1.5"
+        />
+      ))}
+      <rect x="118" y="36" width="66" height="48" rx="13" fill={INK} />
+      <text x="151" y="66" textAnchor="middle" fontSize="16" fontWeight="700" fill="#fff">
+        Meta
+      </text>
+    </Frame>
   );
 }
 
-/** 02 — Your ads look the same */
+/** 02 — look-alike ads are treated as one */
 export function LeakTwo() {
   return (
-    <div className="relative flex flex-col gap-[8.71px] overflow-clip pb-[3.5px] pl-[12.7px] pr-[36.4px] pt-[19.2px]">
-      <Pic n="2ebda" className="relative h-[38.346px] w-[150.909px] shrink-0" />
-      <div className="relative flex flex-col items-center gap-[1.74px]">
-        <Pic n="6a504" className="relative h-[6.973px] w-[150.909px] shrink-0" wrap="inset-[0_-0.6%_-13.04%_-0.6%]" />
-        <p className="h-[12.46px] w-[133px] text-center text-[10.9px] font-bold text-ink">Meta treats these as 1 ad</p>
-      </div>
-      <Pic n="ae667" className="absolute inset-[28.76%_20.91%_55.9%_9.09%]" />
-    </div>
+    <Frame label="Four look-alike ads that Meta treats as one">
+      {[0, 1, 2, 3].map((i) => (
+        <g key={i} transform={`translate(${25 + i * 44} 20)`}>
+          <rect width="34" height="42" rx="9" fill={PEACH} />
+          <rect x="7" y="16" width="20" height="11" rx="3.5" fill={ORANGE} />
+        </g>
+      ))}
+      <path d="M25 72v6h166v-6" fill="none" stroke={INK} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <text x="108" y="99" textAnchor="middle" fontSize="11.5" fontWeight="700" fill={INK}>
+        Meta treats these as 1 ad
+      </text>
+    </Frame>
   );
 }
 
-/** 03 — Budget is spread too thin */
+/** 03 — budget split across many tiny ad sets */
 export function LeakThree() {
+  const bars = [14, 24, 12, 21, 12, 24, 13, 21, 11, 22, 12];
   return (
-    <div className="relative flex flex-col gap-[24.93px] overflow-clip pb-[0.2px] pl-[5.5px] pr-[9.1px] pt-[20.4px]">
-      <div className="flex flex-col items-center gap-[8.73px]">
-        <p className="h-[16.2px] w-[111px] text-center text-[10.9px] font-bold text-brand">Data needed to learn</p>
-        <Pic n="63135" className="relative h-0 w-[185.455px] shrink-0" wrap="inset-[-0.91px_0]" />
-      </div>
-      <div className="flex w-[185.455px] items-start pl-[3.6px]">
-        <Pic n="bf182" className="relative h-[20.4px] w-[174.546px] shrink-0" />
-      </div>
-      <p className="absolute inset-[105.97%_20.86%_-22.43%_18.14%] text-center text-[10px] text-subtle">
+    <Frame label="Eleven tiny ad sets, none with enough data to learn">
+      <text x="108" y="25" textAnchor="middle" fontSize="11.5" fontWeight="700" fill={ORANGE}>
+        Data needed to learn
+      </text>
+      <line x1="22" y1="38" x2="194" y2="38" stroke={ORANGE} strokeWidth="1.8" strokeDasharray="4 4" />
+      {bars.map((h, i) => (
+        <rect key={i} x={23 + i * 16} y={92 - h} width="10" height={h} rx="2" fill="#e7e0d3" />
+      ))}
+      <text x="108" y="111" textAnchor="middle" fontSize="10.5" fill="#5f5a52">
         11 ad sets, none get there
-      </p>
-    </div>
+      </text>
+    </Frame>
   );
 }
 
-/** 04 — The page loses the click */
+/** 04 — the page is slow and loses the click */
 export function LeakFour() {
   return (
-    <div className="relative flex flex-col overflow-clip pb-[43.8px] pl-[21.8px] pr-[41.8px] pt-[5.1px]">
-      <Pic n="3250b" className="relative h-[41.945px] w-[136.364px] shrink-0" wrap="inset-[-2.17%_-0.67%]" />
-      <Pic n="48552" className="absolute inset-[8.44%_74.09%_88.18%_14.09%]" />
-      <Pic n="74570" className="absolute inset-[29.26%_28.18%_66.23%_18.18%]" />
-      <Pic n="a7fb9" className="absolute inset-[29.26%_64.55%_66.23%_18.18%]" />
-      <p className="absolute inset-[37.7%_43.59%_54.87%_33.41%] text-center text-[10px] text-subtle">Loading…</p>
-      <Pic n="a9833" className="absolute inset-[4.5%_6.36%_70.74%_73.64%]" />
-      <p className="absolute inset-[11.82%_10%_78.9%_77.5%] text-center text-[12.7px] font-bold text-white">3s+</p>
-    </div>
+    <Frame label="A page still loading after three seconds">
+      <rect x="28" y="34" width="150" height="58" rx="9" fill="#fff" stroke="#d9d3c7" strokeWidth="1.6" />
+      {[0, 1, 2].map((i) => (
+        <circle key={i} cx={40 + i * 9} cy="45" r="2.4" fill="#d9d3c7" />
+      ))}
+      <rect x="40" y="62" width="126" height="7" rx="3.5" fill="#efebe3" />
+      <rect x="40" y="62" width="44" height="7" rx="3.5" fill={ORANGE} />
+      <text x="103" y="84" textAnchor="middle" fontSize="10.5" fill="#5f5a52">
+        Loading…
+      </text>
+      <ellipse cx="172" cy="32" rx="24" ry="13" fill={INK} />
+      <text x="172" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#fff">
+        3s+
+      </text>
+    </Frame>
   );
 }

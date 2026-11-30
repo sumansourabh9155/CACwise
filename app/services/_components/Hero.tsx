@@ -29,7 +29,7 @@ export default function ServicesHero() {
         ].join(","),
       }}
     >
-      <Deco src="/img/ring.svg" size={160} rotate={-20} className="left-[-40px] top-[150px] hidden lg:block" />
+      <Deco src="/img/ring.svg" size={160} rotate={-20} className="left-[-40px] top-[150px] hidden xl:block" />
       <Deco src="/img/sphere.svg" size={110} rotate={0} className="right-[100px] top-[120px] hidden xl:block" />
       <Deco src="/img/clover.svg" size={180} rotate={14} className="right-[-10px] top-[440px] hidden xl:block" />
       <Deco src="/img/cta-pill.svg" size={150} rotate={-28} className="left-[40px] top-[490px] hidden xl:block" />
@@ -46,7 +46,7 @@ export default function ServicesHero() {
             One team runs your ads, makes your creative and fixes your tracking. You get one weekly update and one number to watch: what each new customer costs.
           </p>
         </div>
-        <ul className="flex flex-wrap items-center justify-center gap-2 md:max-w-[780px]">
+        <ul className="flex flex-wrap items-center justify-center gap-2 md:max-w-[860px]">
           {tags.map((t) => (
             <li key={t} className="glass rounded-full px-[15px] py-[9px] text-[14px] font-medium leading-none text-ink">
               {t}

@@ -110,7 +110,7 @@ export default function FourFixes() {
         lead="Each one closes a leak from above. Together, they keep results from stalling after month two."
       />
       <div className="card-shadow overflow-hidden rounded-[28px] border border-[rgba(18,18,18,0.04)] bg-white lg:grid lg:grid-cols-[minmax(0,493px)_1fr]">
-        <div role="tablist" aria-orientation="vertical" className="flex flex-col gap-2 p-4 lg:py-px lg:pl-[21px] lg:pr-0">
+        <div role="tablist" aria-orientation="vertical" className="grid grid-rows-4 gap-2 p-3 sm:p-4">
           {fixes.map((f, i) => {
             const on = i === active;
             return (
@@ -126,20 +126,20 @@ export default function FourFixes() {
                 tabIndex={on ? 0 : -1}
                 onClick={() => setActive(i)}
                 onKeyDown={(e) => onKey(e, i)}
-                className={`group flex gap-[15.5px] rounded-[16px] border px-5 py-[19px] text-left outline-none transition-all duration-300 focus-visible:ring-2 focus-visible:ring-brand/60 ${
+                className={`group flex items-start gap-4 rounded-[16px] border px-5 py-5 text-left outline-none transition-all duration-300 focus-visible:ring-2 focus-visible:ring-brand/60 ${
                   on
                     ? "border-[#f3c9b5] bg-[#fbf6f1]"
-                    : "border-white bg-white hover:border-line hover:bg-[#fcfbf8]"
+                    : "border-transparent bg-white hover:border-line hover:bg-[#fcfbf8]"
                 }`}
               >
                 <span
-                  className={`flex h-[38px] min-w-[34px] shrink-0 items-center justify-center rounded-[10px] px-2 font-display text-[15px] font-bold transition-colors duration-300 ${
+                  className={`flex size-[40px] shrink-0 items-center justify-center rounded-[10px] font-display text-[15px] font-bold transition-colors duration-300 ${
                     on ? "bg-brand text-white" : "bg-sand text-ink group-hover:bg-peach-50 group-hover:text-brand"
                   }`}
                 >
                   {f.n}
                 </span>
-                <span className="flex flex-col gap-[4.2px]">
+                <span className="flex flex-col gap-1">
                   <span className="font-display text-[20px] font-bold leading-[26px] tracking-[-0.3px] text-ink">{f.title}</span>
                   <span className="max-w-[378px] text-[15px] leading-[22.5px] text-body">{f.body}</span>
                 </span>
@@ -172,7 +172,7 @@ export default function FourFixes() {
                 <li
                   key={r.name}
                   style={{ animationDelay: `${80 + i * 60}ms` }}
-                  className="row-in flex h-[49px] items-center justify-between gap-3 rounded-[12px] border border-[#f0ede7] px-[15px] text-[14px] text-ink transition-colors hover:border-[#e2ded6] hover:bg-[#fcfbf8]"
+                  className="row-in flex min-h-[49px] items-center py-2 justify-between gap-3 rounded-[12px] border border-[#f0ede7] px-[15px] text-[14px] text-ink transition-colors hover:border-[#e2ded6] hover:bg-[#fcfbf8]"
                 >
                   {r.name}
                   <span className={`shrink-0 rounded-[11.5px] px-[9px] py-1 text-[12px] font-semibold ${toneClass[r.tone]}`}>{r.tag}</span>

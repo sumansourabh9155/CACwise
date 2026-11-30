@@ -26,10 +26,10 @@ export default function AboutHero() {
       <div className="relative z-10">
         <Header active="About" />
       </div>
-      <Deco src="/img/about/hero-ring.svg" size={160} rotate={-20} className="-left-[40px] top-[140px] hidden md:block" />
-      <Deco src="/img/about/hero-clover.svg" size={180} rotate={14} className="-right-[30px] bottom-[20px] hidden md:block" />
-      <Deco src="/img/about/hero-pill.svg" size={150} rotate={-28} className="bottom-[40px] left-[40px] hidden md:block" />
-      <Deco src="/img/about/hero-sphere.svg" size={110} rotate={0} className="right-[40px] top-[100px] hidden lg:block" />
+      <Deco src="/img/about/hero-ring.svg" size={160} rotate={-20} className="-left-[40px] top-[140px] hidden xl:block" />
+      <Deco src="/img/about/hero-clover.svg" size={180} rotate={14} className="-right-[30px] bottom-[20px] hidden xl:block" />
+      <Deco src="/img/about/hero-pill.svg" size={150} rotate={-28} className="bottom-[40px] left-[40px] hidden xl:block" />
+      <Deco src="/img/about/hero-sphere.svg" size={110} rotate={0} className="right-[40px] top-[100px] hidden xl:block" />
 
       <div className="relative mx-auto mt-[52px] flex max-w-[901px] flex-col items-center gap-[24px] text-center md:mt-[72px]">
         <Eyebrow>About CACwise</Eyebrow>

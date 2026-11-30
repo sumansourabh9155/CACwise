@@ -16,9 +16,9 @@ const rightBg = [
 
 export default function DeeperAudit() {
   return (
-    <section className="py-[72px] lg:py-[112px]">
+    <section className="py-16 lg:py-[112px]">
       <div className={`${container} grid gap-4 lg:grid-cols-[593fr_511fr]`}>
-        <div className="card-shadow flex flex-col gap-[13.5px] rounded-[24px] border border-line bg-white p-6 sm:px-[36px] sm:py-[37px]">
+        <div className="card-shadow flex flex-col gap-[13.5px] rounded-[24px] border border-line bg-white px-[28px] py-[32px] sm:px-[36px] sm:py-[37px]">
           <span className="flex size-[46px] items-center justify-center rounded-[12px] bg-peach-50">
             <img src="/img/thank-you/key.svg" alt="" width={22} height={22} />
           </span>
@@ -36,7 +36,7 @@ export default function DeeperAudit() {
         </div>
 
         <div
-          className="flex flex-col justify-between gap-[30px] rounded-[24px] bg-surface-muted p-6 sm:px-[35px] sm:py-[36px]"
+          className="flex flex-col justify-between gap-[30px] rounded-[24px] bg-surface-muted px-[28px] py-[32px] sm:px-[35px] sm:py-[36px]"
           style={{ backgroundImage: rightBg }}
         >
           <div className="flex flex-col gap-[14px]">
@@ -50,17 +50,17 @@ export default function DeeperAudit() {
               See how the 4C system brings CAC down, so you know what we’ll look at on the call.
             </p>
           </div>
-          <div className="flex flex-wrap gap-[10px]">
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-[10px]">
             <Link
-              href="/#how-we-work"
-              className="btn-dark inline-flex items-center gap-[9px] whitespace-nowrap rounded-[16px] px-[26px] py-[17px] text-[16px] leading-none"
+              href="/services"
+              className="btn-dark inline-flex items-center justify-center gap-[9px] whitespace-nowrap rounded-[16px] px-[26px] py-[17px] text-[16px] leading-none"
             >
               See how we work
               <img src="/img/thank-you/arrow.svg" alt="" width={18} height={18} />
             </Link>
             <Link
               href="/about"
-              className="btn-light inline-flex items-center whitespace-nowrap rounded-[16px] px-[26px] py-[17px] text-[16px] font-medium leading-none"
+              className="btn-light inline-flex items-center justify-center whitespace-nowrap rounded-[16px] px-[26px] py-[17px] text-[16px] font-medium leading-none"
             >
               About CACwise
             </Link>

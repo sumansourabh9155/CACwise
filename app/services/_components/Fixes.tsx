@@ -127,7 +127,7 @@ function Panel({ fix }: { fix: Fix }) {
   const { mock } = fix;
   return (
     <div
-      className="relative flex min-h-[320px] flex-1 items-center justify-center overflow-hidden bg-surface-muted px-5 py-12 sm:px-10 lg:min-h-0 lg:self-stretch lg:basis-[537px] lg:flex-none"
+      className="relative hidden min-h-[320px] flex-1 items-center justify-center overflow-hidden bg-surface-muted px-5 py-12 sm:flex sm:px-10 lg:min-h-0 lg:flex-none lg:basis-[45%] lg:self-stretch xl:basis-[537px]"
       style={{
         backgroundImage:
           "radial-gradient(ellipse 160px 140px at 100% 0%, rgba(255,77,0,0.12), rgba(255,77,0,0)), radial-gradient(ellipse 170px 140px at 0% 100%, rgba(212,231,233,0.9), rgba(212,231,233,0))",
@@ -153,7 +153,7 @@ function Panel({ fix }: { fix: Fix }) {
 
 function Copy({ fix }: { fix: Fix }) {
   return (
-    <div className="flex flex-1 flex-col gap-[28px] px-6 py-10 sm:px-10 lg:px-[51px] lg:py-0">
+    <div className="flex flex-1 flex-col gap-[28px] px-6 py-8 sm:px-10 sm:py-10 lg:px-10 lg:py-12 xl:px-[51px]">
       <div className="flex flex-col gap-[16px]">
         <span className="flex size-[46px] items-center justify-center rounded-[12px] bg-peach-50">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -195,7 +195,7 @@ function Stripe() {
 export default function Fixes() {
   return (
     <section className={`${container} pt-[72px] md:pt-[112px]`}>
-      <div className="flex justify-center">
+      <div className="flex justify-start [&_h2]:[text-wrap:balance] max-sm:[&>div]:items-start max-sm:[&>div]:text-left sm:justify-center">
         <SectionHead
           eyebrow="The core service"
           title="Four fixes, run every week"
@@ -207,7 +207,7 @@ export default function Fixes() {
           <div key={f.label}>
             {i > 0 && <Stripe />}
             <div
-              className={`flex flex-col overflow-hidden border border-[#eae5dd] bg-white lg:min-h-[462px] lg:flex-row lg:items-center ${
+              className={`flex flex-col overflow-hidden border border-[#eae5dd] bg-white lg:min-h-[462px] lg:flex-row lg:items-stretch ${
                 f.flip ? "lg:flex-row-reverse" : ""
               }`}
             >

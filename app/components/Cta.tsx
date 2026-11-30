@@ -1,3 +1,4 @@
+import { offer } from "../site";
 import { CheckCircle } from "./icons";
 import { AuditButton } from "./ui";
 
@@ -34,7 +35,7 @@ export default function Cta() {
             Get my free audit
           </AuditButton>
           <p className="flex items-center gap-[6px] text-[14px] text-secondary">
-            <CheckCircle size={16} fill="#22c55e" />5 founding spots open
+            <CheckCircle size={16} fill="#22c55e" />{offer.spotsText}
           </p>
         </div>
       </div>

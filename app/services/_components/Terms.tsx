@@ -12,11 +12,11 @@ const weekly = ["Monday account review", "New creative live mid-week", "A 3-minu
 export default function Terms() {
   return (
     <section className={`${container} pt-[72px] md:pt-[112px]`}>
-      <div className="flex flex-col items-stretch gap-4 lg:flex-row lg:items-start">
-        <div className="flex flex-col gap-[16px] rounded-[24px] bg-navy p-7 sm:p-10 lg:w-[583px] lg:shrink-0">
+      <div className="flex flex-col items-stretch gap-4 lg:flex-row lg:items-stretch">
+        <div className="flex flex-col gap-[16px] rounded-[24px] bg-navy p-7 sm:p-10 lg:w-[55.4%] lg:shrink-0">
           <p className="text-[15px] font-semibold text-[#ff9a6b]">How we work together</p>
-          <h2 className="font-display text-[34px] font-extrabold leading-[1.06] tracking-[-1.1px] text-white md:text-[44px] md:leading-[46.6px] md:tracking-[-1.3px]">
-            Simple terms, no lock-ins
+          <h2 className="font-display text-[34px] font-extrabold leading-[1.06] tracking-[-1.1px] text-white md:text-[44px] md:leading-[46.6px] md:tracking-[-1.3px] [text-wrap:balance]">
+            Simple terms, no lock‑ins
           </h2>
           <ul className="flex flex-col gap-[16px]">
             {terms.map((t) => (
@@ -28,7 +28,7 @@ export default function Terms() {
             ))}
           </ul>
         </div>
-        <div className="flex flex-col gap-[14px] rounded-[28px] border border-line bg-white p-7 sm:p-[41px] lg:h-[405px] lg:flex-1">
+        <div className="flex flex-col gap-[14px] rounded-[28px] border border-line bg-white p-7 sm:p-[41px] lg:flex-1 lg:justify-center">
           <span className="flex size-[46px] items-center justify-center rounded-[12px] bg-peach-50">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/services/clock.svg" alt="" className="size-[22px]" />
