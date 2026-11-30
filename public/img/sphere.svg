@@ -1,0 +1,32 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon" clip-path="url(#clip0_0_4)">
+<g id="Vector" filter="url(#filter0_f_0_4)">
+<path d="M62.4 114.6C79.6313 114.6 93.6 112.182 93.6 109.2C93.6 106.218 79.6313 103.8 62.4 103.8C45.1687 103.8 31.2 106.218 31.2 109.2C31.2 112.182 45.1687 114.6 62.4 114.6Z" fill="black" fill-opacity="0.16"/>
+</g>
+<path id="Vector_2" d="M60 100.8C84.5214 100.8 104.4 80.9214 104.4 56.4C104.4 31.8786 84.5214 12 60 12C35.4786 12 15.6 31.8786 15.6 56.4C15.6 80.9214 35.4786 100.8 60 100.8Z" fill="url(#paint0_radial_0_4)"/>
+<g id="Vector_3" filter="url(#filter1_f_0_4)">
+<path d="M46.8 42.2354C53.1135 38.5903 56.6198 32.8437 54.6315 29.4C52.6433 25.9563 45.9135 26.1195 39.6 29.7646C33.2865 33.4097 29.7802 39.1563 31.7685 42.6C33.7567 46.0437 40.4865 45.8805 46.8 42.2354Z" fill="white" fill-opacity="0.7"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="22.8" y="95.4" width="79.2" height="27.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.2" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<filter id="filter1_f_0_4" x="22.8118" y="18.5203" width="40.7764" height="34.9593" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.2" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(46.68 38.64) scale(66.6)">
+<stop stop-color="white"/>
+<stop offset="0.18" stop-color="#B3A6EE"/>
+<stop offset="0.7" stop-color="#4921BA"/>
+<stop offset="1" stop-color="#2A0F7A"/>
+</radialGradient>
+<clipPath id="clip0_0_4">
+<rect width="120" height="120" fill="white"/>
+</clipPath>
+</defs>
+</svg>

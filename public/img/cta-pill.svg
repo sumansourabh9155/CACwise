@@ -1,0 +1,27 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<g id="Vector" filter="url(#filter0_f_0_4)">
+<path d="M103.6 68.6H42C31.9484 68.6 23.8 76.7484 23.8 86.8C23.8 96.8516 31.9484 105 42 105H103.6C113.652 105 121.8 96.8516 121.8 86.8C121.8 76.7484 113.652 68.6 103.6 68.6Z" fill="black"/>
+</g>
+<path id="Vector_2" d="M100.8 51.8H39.2C29.1484 51.8 21 59.9484 21 70C21 80.0516 29.1484 88.2 39.2 88.2H100.8C110.852 88.2 119 80.0516 119 70C119 59.9484 110.852 51.8 100.8 51.8Z" fill="url(#paint0_linear_0_4)"/>
+<g id="Vector_3" filter="url(#filter1_f_0_4)">
+<path d="M90.3 57.4H34.3C32.367 57.4 30.8 58.967 30.8 60.9C30.8 62.833 32.367 64.4 34.3 64.4H90.3C92.233 64.4 93.8 62.833 93.8 60.9C93.8 58.967 92.233 57.4 90.3 57.4Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="15.4" y="60.2" width="114.8" height="53.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.2" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<filter id="filter1_f_0_4" x="22.4" y="49" width="79.8" height="23.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.2" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="21" y1="51.8" x2="119" y2="51.8" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CFE7EA"/>
+<stop offset="1" stop-color="#4E9AA3"/>
+</linearGradient>
+</defs>
+</svg>

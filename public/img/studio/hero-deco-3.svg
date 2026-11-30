@@ -1,0 +1,57 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="130" height="130" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon" clip-path="url(#clip0_0_25)">
+<g id="Vector" filter="url(#filter0_f_0_25)">
+<path d="M67.6 125.45C88.4211 125.45 105.3 122.831 105.3 119.6C105.3 116.369 88.4211 113.75 67.6 113.75C46.7789 113.75 29.9 116.369 29.9 119.6C29.9 122.831 46.7789 125.45 67.6 125.45Z" fill="black" fill-opacity="0.14"/>
+</g>
+<g id="Group">
+<path id="Vector_2" d="M65 59.8C79.3594 59.8 91 48.1594 91 33.8C91 19.4406 79.3594 7.8 65 7.8C50.6406 7.8 39 19.4406 39 33.8C39 48.1594 50.6406 59.8 65 59.8Z" fill="url(#paint0_radial_0_25)"/>
+<path id="Vector_3" d="M96.2 89.7C110.559 89.7 122.2 78.0594 122.2 63.7C122.2 49.3406 110.559 37.7 96.2 37.7C81.8406 37.7 70.2 49.3406 70.2 63.7C70.2 78.0594 81.8406 89.7 96.2 89.7Z" fill="url(#paint1_radial_0_25)"/>
+<path id="Vector_4" d="M65 119.6C79.3594 119.6 91 107.959 91 93.6C91 79.2406 79.3594 67.6 65 67.6C50.6406 67.6 39 79.2406 39 93.6C39 107.959 50.6406 119.6 65 119.6Z" fill="url(#paint2_radial_0_25)"/>
+<path id="Vector_5" d="M33.8 89.7C48.1594 89.7 59.8 78.0594 59.8 63.7C59.8 49.3406 48.1594 37.7 33.8 37.7C19.4406 37.7 7.8 49.3406 7.8 63.7C7.8 78.0594 19.4406 89.7 33.8 89.7Z" fill="url(#paint3_radial_0_25)"/>
+<path id="Vector_6" d="M65 89.7C79.3594 89.7 91 78.0594 91 63.7C91 49.3406 79.3594 37.7 65 37.7C50.6406 37.7 39 49.3406 39 63.7C39 78.0594 50.6406 89.7 65 89.7Z" fill="url(#paint4_radial_0_25)"/>
+</g>
+<g id="Vector_7" filter="url(#filter1_f_0_25)">
+<path d="M54.4723 33.9019C60.3286 31.1711 63.9692 26.5835 62.6038 23.6554C61.2384 20.7272 55.384 20.5673 49.5277 23.2981C43.6714 26.0289 40.0308 30.6165 41.3962 33.5446C42.7616 36.4728 48.616 36.6327 54.4723 33.9019Z" fill="white" fill-opacity="0.75"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_25" x="22.1" y="105.95" width="91" height="27.3" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.9" result="effect1_foregroundBlur_0_25"/>
+</filter>
+<filter id="filter1_f_0_25" x="33.3094" y="13.5502" width="37.3813" height="30.0996" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.9" result="effect1_foregroundBlur_0_25"/>
+</filter>
+<radialGradient id="paint0_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.7 20.8) scale(52)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.7 20.8) scale(52)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint2_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.7 20.8) scale(52)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint3_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.7 20.8) scale(52)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint4_radial_0_25" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.7 20.8) scale(52)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<clipPath id="clip0_0_25">
+<rect width="130" height="130" fill="white"/>
+</clipPath>
+</defs>
+</svg>

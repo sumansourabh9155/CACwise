@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<g id="Vector" filter="url(#filter0_f_0_34)">
+<path d="M93.6 169.2C124.417 169.2 149.4 165.171 149.4 160.2C149.4 155.229 124.417 151.2 93.6 151.2C62.7825 151.2 37.8 155.229 37.8 160.2C37.8 165.171 62.7825 169.2 93.6 169.2Z" fill="black" fill-opacity="0.16"/>
+</g>
+<g id="Group">
+<path id="Vector_2" d="M142.2 86.4C142.2 111.193 118.829 131.292 90 131.292C61.1707 131.292 37.8 111.193 37.8 86.4C37.8 61.6068 61.1707 41.508 90 41.508C118.829 41.508 142.2 61.6068 142.2 86.4Z" stroke-width="33.385" stroke="url(#paint0_linear_0_34)"/>
+<path id="Vector_3" d="M142.2 86.4C142.2 111.193 118.829 131.292 90 131.292C61.1707 131.292 37.8 111.193 37.8 86.4C37.8 61.6068 61.1707 41.508 90 41.508C118.829 41.508 142.2 61.6068 142.2 86.4Z" stroke-width="1.66925" stroke="white" stroke-opacity="0.35"/>
+<g id="Vector_4" filter="url(#filter1_f_0_34)">
+<path d="M34.2 66.276C37.6523 53.511 46.6774 42.3754 59.4085 35.1723C72.1396 27.9691 87.6028 25.2496 102.6 27.576" stroke-width="7.51163" stroke-linecap="round" stroke="white" stroke-opacity="0.8"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_34" x="27" y="140.4" width="133.2" height="39.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5.4" result="effect1_foregroundBlur_0_34"/>
+</filter>
+<filter id="filter1_f_0_34" x="20.4277" y="12.9933" width="95.9441" height="67.055" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5.00775" result="effect1_foregroundBlur_0_34"/>
+</filter>
+<linearGradient id="paint0_linear_0_34" x1="37.8" y1="41.508" x2="126.572" y2="144.732" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B3A6EE"/>
+<stop offset="0.55" stop-color="#4921BA"/>
+<stop offset="1" stop-color="#C23A00"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<g id="Vector" filter="url(#filter0_f_0_4)">
+<path d="M72.8 131.6C96.7692 131.6 116.2 128.466 116.2 124.6C116.2 120.734 96.7692 117.6 72.8 117.6C48.8308 117.6 29.4 120.734 29.4 124.6C29.4 128.466 48.8308 131.6 72.8 131.6Z" fill="black"/>
+</g>
+<g id="Group">
+<path id="Vector_2" d="M110.6 67.2C110.6 86.4836 92.4228 102.116 70 102.116C47.5772 102.116 29.4 86.4836 29.4 67.2C29.4 47.9164 47.5772 32.284 70 32.284C92.4228 32.284 110.6 47.9164 110.6 67.2Z" stroke-width="25.9661" stroke="url(#paint0_linear_0_4)"/>
+<path id="Vector_3" d="M110.6 67.2C110.6 86.4836 92.4228 102.116 70 102.116C47.5772 102.116 29.4 86.4836 29.4 67.2C29.4 47.9164 47.5772 32.284 70 32.284C92.4228 32.284 110.6 47.9164 110.6 67.2Z" stroke-width="1.29831" stroke="white"/>
+<g id="Vector_4" filter="url(#filter1_f_0_4)">
+<path d="M26.6 51.548C29.2851 41.6197 36.3046 32.9586 46.2066 27.3562C56.1085 21.7538 68.1355 19.6385 79.8 21.448" stroke-width="5.84238" stroke-linecap="round" stroke="white"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="21" y="109.2" width="103.6" height="30.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.2" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<filter id="filter1_f_0_4" x="15.8882" y="10.1059" width="74.6232" height="52.1539" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.89492" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="29.4" y1="32.284" x2="98.4452" y2="112.569" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF9A6B"/>
+<stop offset="0.55" stop-color="#FF4D00"/>
+<stop offset="1" stop-color="#C23A00"/>
+</linearGradient>
+</defs>
+</svg>

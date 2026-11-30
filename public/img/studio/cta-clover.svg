@@ -1,0 +1,57 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon" clip-path="url(#clip0_0_19)">
+<g id="Vector" filter="url(#filter0_f_0_19)">
+<path d="M62.4 115.8C81.6195 115.8 97.2 113.382 97.2 110.4C97.2 107.418 81.6195 105 62.4 105C43.1805 105 27.6 107.418 27.6 110.4C27.6 113.382 43.1805 115.8 62.4 115.8Z" fill="black" fill-opacity="0.14"/>
+</g>
+<g id="Group">
+<path id="Vector_2" d="M60 55.2C73.2548 55.2 84 44.4548 84 31.2C84 17.9452 73.2548 7.2 60 7.2C46.7452 7.2 36 17.9452 36 31.2C36 44.4548 46.7452 55.2 60 55.2Z" fill="url(#paint0_radial_0_19)"/>
+<path id="Vector_3" d="M88.8 82.8C102.055 82.8 112.8 72.0548 112.8 58.8C112.8 45.5452 102.055 34.8 88.8 34.8C75.5452 34.8 64.8 45.5452 64.8 58.8C64.8 72.0548 75.5452 82.8 88.8 82.8Z" fill="url(#paint1_radial_0_19)"/>
+<path id="Vector_4" d="M60 110.4C73.2548 110.4 84 99.6548 84 86.4C84 73.1452 73.2548 62.4 60 62.4C46.7452 62.4 36 73.1452 36 86.4C36 99.6548 46.7452 110.4 60 110.4Z" fill="url(#paint2_radial_0_19)"/>
+<path id="Vector_5" d="M31.2 82.8C44.4548 82.8 55.2 72.0548 55.2 58.8C55.2 45.5452 44.4548 34.8 31.2 34.8C17.9452 34.8 7.2 45.5452 7.2 58.8C7.2 72.0548 17.9452 82.8 31.2 82.8Z" fill="url(#paint3_radial_0_19)"/>
+<path id="Vector_6" d="M60 82.8C73.2548 82.8 84 72.0548 84 58.8C84 45.5452 73.2548 34.8 60 34.8C46.7452 34.8 36 45.5452 36 58.8C36 72.0548 46.7452 82.8 60 82.8Z" fill="url(#paint4_radial_0_19)"/>
+</g>
+<g id="Vector_7" filter="url(#filter1_f_0_19)">
+<path d="M50.2821 31.2941C55.688 28.7733 59.0485 24.5386 57.7881 21.8357C56.5277 19.1328 51.1237 18.9852 45.7179 21.5059C40.312 24.0267 36.9515 28.2614 38.2119 30.9643C39.4723 33.6672 44.8763 33.8148 50.2821 31.2941Z" fill="white" fill-opacity="0.75"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_19" x="20.4" y="97.8" width="84" height="25.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.6" result="effect1_foregroundBlur_0_19"/>
+</filter>
+<filter id="filter1_f_0_19" x="30.7471" y="12.5079" width="34.5058" height="27.7843" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3.6" result="effect1_foregroundBlur_0_19"/>
+</filter>
+<radialGradient id="paint0_radial_0_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8 19.2) scale(48)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8 19.2) scale(48)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint2_radial_0_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8 19.2) scale(48)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint3_radial_0_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8 19.2) scale(48)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<radialGradient id="paint4_radial_0_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8 19.2) scale(48)">
+<stop stop-color="#F1F1C8"/>
+<stop offset="0.45" stop-color="#C3CB5A"/>
+<stop offset="1" stop-color="#8E9A2E"/>
+</radialGradient>
+<clipPath id="clip0_0_19">
+<rect width="120" height="120" fill="white"/>
+</clipPath>
+</defs>
+</svg>
