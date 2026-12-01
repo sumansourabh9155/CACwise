@@ -1,16 +1,10 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Mark" clip-path="url(#clip0_0_4)">
-<path id="Vector" d="M21.5625 0H8.4375C3.7776 0 0 3.7776 0 8.4375V21.5625C0 26.2224 3.7776 30 8.4375 30H21.5625C26.2224 30 30 26.2224 30 21.5625V8.4375C30 3.7776 26.2224 0 21.5625 0Z" fill="url(#paint0_linear_0_4)"/>
-<path id="Vector_2" d="M7.5 9.84375L12.6562 15L16.4062 12.1875L22.5 19.2188" stroke-width="2.4375" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-<path id="Vector_3" d="M18.2812 19.2188H22.5V15" stroke-width="2.4375" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
-</g>
-<defs>
-<linearGradient id="paint0_linear_0_4" x1="0" y1="0" x2="30" y2="30" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FF6A26"/>
-<stop offset="1" stop-color="#FF4D00"/>
-</linearGradient>
-<clipPath id="clip0_0_4">
-<rect width="30" height="30" fill="white"/>
-</clipPath>
-</defs>
+<svg width="31" height="31" viewBox="2.5 2.5 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.5061 22.5059C21.1574 23.8611 19.4457 24.7977 17.5771 25.2029" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M16.6159 25.3592C14.7092 25.5721 12.7817 25.2275 11.0669 24.3672" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M10.199 23.9013C8.5853 22.8713 7.30411 21.3963 6.51001 19.6543" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M6.13806 18.7555C5.50633 16.9512 5.40944 15.0027 5.85906 13.1445" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M6.13794 12.213C6.77446 10.3939 7.92708 8.79966 9.45494 7.625" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M10.23 7.09872C11.8624 6.07296 13.7583 5.54511 15.686 5.57972" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M16.647 5.64258C18.5489 5.86133 20.3468 6.62573 21.824 7.84358" stroke-width="4.96" stroke="#FF5E16"/>
+<path d="M15.5 19.9999C17.9852 19.9999 19.9999 17.9852 19.9999 15.5C19.9999 13.0147 17.9852 11 15.5 11C13.0147 11 11 13.0147 11 15.5C11 17.9852 13.0147 19.9999 15.5 19.9999Z" fill="black"/>
 </svg>

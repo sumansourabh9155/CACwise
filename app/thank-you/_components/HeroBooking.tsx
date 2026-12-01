@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Header from "../../components/Header";
 import { site } from "../../site";
+import BookingCalendar from "./BookingCalendar";
 import SiteChip from "./SiteChip";
 
 const heroBg = [
@@ -55,7 +56,7 @@ export default function HeroBooking() {
           <SiteChip />
           <div className="flex flex-col gap-[18px]">
             <p className="text-[17px] leading-[1.55] text-secondary lg:text-[19px] lg:leading-[29.4px]">
-              Pick a 15-minute slot and we’ll walk you through your audit, or talk scope if you’re planning a build.
+              Pick a 30-minute slot and we’ll walk you through your audit, or talk scope if you’re planning a build.
             </p>
             <p className="text-[15px] leading-[22.5px] text-secondary">
               We reply within <b className="font-semibold text-ink">4 working hours</b> · audits are ready within{" "}
@@ -67,20 +68,14 @@ export default function HeroBooking() {
         <div className="glass flex w-full min-w-0 flex-col gap-5 rounded-[28px] bg-white p-6 sm:p-[31px]">
           <div className="flex items-center justify-between gap-3">
             <h2 className="font-display text-[20px] font-bold leading-[26px] tracking-[-0.3px] text-ink">
-              Pick a 15-minute slot
+              Pick a 30-minute slot
             </h2>
             <span className="rounded-[11px] bg-success-bg px-[10px] py-[4px] text-[12px] font-semibold text-success-text">
               Google Meet
             </span>
           </div>
           {site.bookingUrl ? (
-            <iframe
-              id="booking-calendar"
-              title="Book a 15-minute audit call"
-              src={site.bookingUrl}
-              loading="lazy"
-              className="h-[560px] w-full rounded-[18px] border border-line bg-white"
-            />
+            <BookingCalendar url={site.bookingUrl} />
           ) : (
           <div
             id="booking-calendar"

@@ -6,8 +6,8 @@
 <path id="Vector_2" d="M100.5 18H49.5C33.7599 18 21 30.7599 21 46.5V97.5C21 113.24 33.7599 126 49.5 126H100.5C116.24 126 129 113.24 129 97.5V46.5C129 30.7599 116.24 18 100.5 18Z" fill="url(#paint0_linear_0_4)"/>
 <path id="Vector_3" d="M99 24H51C37.7452 24 27 34.7452 27 48V96C27 109.255 37.7452 120 51 120H99C112.255 120 123 109.255 123 96V48C123 34.7452 112.255 24 99 24Z" fill="url(#paint1_linear_0_4)" stroke-width="1.5" stroke="white" stroke-opacity="0.9"/>
 <g id="Group">
-<path id="Vector_4" d="M57 59.625L69.375 72L78.375 65.25L93 82.125" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#FF4D00"/>
-<path id="Vector_5" d="M82.875 82.125H93V72" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#FF4D00"/>
+<path id="Vector_4" d="M57 82.125L69.375 69.75L78.375 76.5L93 59.625" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#FF4D00"/>
+<path id="Vector_5" d="M82.875 59.625H93V69.75" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#FF4D00"/>
 </g>
 <path id="Vector_6" d="M36 33C62 26 87.5 26.5 112.5 34.5" stroke-width="4.5" stroke-linecap="round" stroke="white" stroke-opacity="0.9"/>
 </g>

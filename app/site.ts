@@ -13,8 +13,8 @@ export const site = {
   linkedin: "",
   /** Founder's own LinkedIn profile, used on the About page */
   founderLinkedin: "",
-  /** Cal.com / Calendly link, e.g. https://cal.com/cacwise/audit */
-  bookingUrl: "",
+  /** Calendly event link, e.g. https://calendly.com/cacwise/audit-call */
+  bookingUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/cacwise",
   /** Where every "Get my free audit" button goes */
   auditHref: "/thank-you",
 };

@@ -1,0 +1,71 @@
+import { site } from "../../site";
+
+/**
+ * Sends the contact form to your inbox through Resend (https://resend.com).
+ * Set these in .env.local (and on your host):
+ *   RESEND_API_KEY   your Resend API key
+ *   CONTACT_TO       where messages go (defaults to the site email)
+ *   CONTACT_FROM     a verified sender, e.g. "CACwise <hello@cacwise.com>"
+ * Without RESEND_API_KEY the route answers 503 and the form falls back to the visitor's email app.
+ */
+
+const hits = new Map<string, number[]>();
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_HITS = 5;
+
+function limited(ip: string) {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+  recent.push(now);
+  hits.set(ip, recent);
+  return recent.length > MAX_HITS;
+}
+
+const clean = (v: unknown, max: number) =>
+  String(v ?? "")
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "")
+    .trim()
+    .slice(0, max);
+
+export async function POST(request: Request) {
+  let data: Record<string, unknown>;
+  try {
+    data = await request.json();
+  } catch {
+    return Response.json({ error: "bad_request" }, { status: 400 });
+  }
+
+  // Honeypot: real visitors never fill this hidden field.
+  if (clean(data.company, 100)) return Response.json({ ok: true });
+
+  const name = clean(data.name, 100);
+  const email = clean(data.email, 200);
+  const message = clean(data.message, 4000);
+  if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return Response.json({ error: "invalid" }, { status: 400 });
+  }
+
+  const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  if (limited(ip)) return Response.json({ error: "rate_limited" }, { status: 429 });
+
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return Response.json({ error: "not_configured" }, { status: 503 });
+
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from: process.env.CONTACT_FROM ?? `CACwise <onboarding@resend.dev>`,
+      to: [process.env.CONTACT_TO ?? site.email],
+      reply_to: email,
+      subject: `CACwise enquiry from ${name.replace(/[\r\n]+/g, " ")}`,
+      text: `${message}\n\n—\n${name}\n${email}`,
+    }),
+  });
+
+  if (!res.ok) {
+    console.error("[contact] Resend rejected the message:", res.status, await res.text().catch(() => ""));
+    return Response.json({ error: "send_failed" }, { status: 502 });
+  }
+  return Response.json({ ok: true });
+}
