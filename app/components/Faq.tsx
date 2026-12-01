@@ -13,7 +13,7 @@ const items = [
   { q: "How do you report?", a: "A 3-minute video or WhatsApp note every Friday, plus a monthly strategy call." },
   { q: "How is CACwise different from a freelancer or an in-house hire?", a: "You get a whole team (strategy, creative, tracking and landing pages) led by the founder, for less than a single senior hire, with no long lock-in." },
   { q: "What if CAC goes up?", a: "We tell you straight away, show you which leak is responsible, and change the plan. You can leave any month after the first three." },
-  { q: "Do you work with brands under Rs 2L ad spend?", a: "Not yet. Below Rs 2L a month there isn’t enough data to test properly. Take the free audit and we’ll tell you what to fix on your own first." },
+  { q: "Do you work with brands under $2,000 a month in ad spend?", a: "Not yet. Below $2,000 a month there isn’t enough data to test properly. Take the free audit and we’ll tell you what to fix on your own first." },
 ];
 
 export default function Faq() {

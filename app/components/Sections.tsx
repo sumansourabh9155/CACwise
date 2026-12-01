@@ -148,13 +148,13 @@ export function FourPromises() {
 /* ─────────── Fit / not a fit ─────────── */
 export function FitNotAFit() {
   const fit = [
-    "You spend Rs 2L+ a month on Meta or Google ads",
+    "You spend $2,000+ a month on Meta or Google ads",
     "Your margins or repeat customers can pay for growth",
     "You sell online or win customers through ads, in any category",
     "You want profitable revenue, not ROAS screenshots",
   ];
   const notFit = [
-    "You spend under Rs 2L a month on ads",
+    "You spend under $2,000 a month on ads",
     "Margins are too thin to survive a 2.5x ROAS",
     "You want guaranteed ROAS before we’ve seen your data",
     "You want us to own results without access to your accounts",
@@ -197,7 +197,7 @@ export function GiveBackOffer() {
     `After ${offer.period}, continue month to month or walk away`,
   ];
   const asks = [
-    { n: "01", t: "A brand worth backing", b: "A real product, a team that acts on the work, and Rs 2L+ a month in ad spend." },
+    { n: "01", t: "A brand worth backing", b: "A real product, a team that acts on the work, and $2,000+ a month in ad spend." },
     { n: "02", t: "Honest feedback", b: "Tell us what’s working and what isn’t, every month." },
     { n: "03", t: "Your story, if we earn it", b: "A short video and a case study with your numbers, only if you’re happy and you approve it." },
   ];

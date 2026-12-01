@@ -119,7 +119,7 @@ export default function Hero() {
       <div className="relative mx-auto mt-[82px] flex max-w-[1000px] flex-col items-center">
         <div className="glass flex min-h-[33px] items-center gap-2 rounded-[20px] px-[15px] py-[6px] text-[12.5px] font-medium text-ink sm:rounded-full sm:py-0 sm:text-[14px]">
           <span className="size-[8px] shrink-0 rounded-[4px] bg-brand" />
-          For growing brands spending Rs 2L+ a month on ads
+          For growing brands spending $2,000+ a month on ads
         </div>
 
         <h1 className="mt-[26px] text-center font-display text-[44px] font-extrabold leading-[1.02] tracking-[-1.5px] text-ink sm:text-[64px] md:text-[80px] md:leading-[81.6px] md:tracking-[-2.8px]">
