@@ -9,9 +9,9 @@ import { breadcrumbSchema } from "../schema";
 import { pageMetadata } from "../seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Book a Free Ad Account Audit Call | CACwise",
+  title: "Book a Free 15-Minute Ad Audit Call | CACwise",
   description:
-    "Pick a 30-minute slot for your free 20-point ad account audit and 3 ad concepts. Founder-led, no obligation.",
+    "Pick a 15-minute slot for your free 20-point ad account audit and 3 ad concepts. Founder-led, no obligation.",
   path: "/book-call",
 });
 

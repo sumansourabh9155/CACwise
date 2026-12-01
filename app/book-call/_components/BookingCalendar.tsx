@@ -29,7 +29,7 @@ function Widget({ url }: { url: string }) {
           hideGdprBanner: true,
         }}
         prefill={site ? { customAnswers: { a1: site } } : undefined}
-        iframeTitle="Book a 30-minute audit call"
+        iframeTitle="Book a 15-minute audit call"
       />
     </div>
   );

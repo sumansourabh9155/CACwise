@@ -7,7 +7,7 @@
 - [Services](https://www.cacwise.com/services): Meta Ads, Google Ads, creative, tracking, CRO
 - [Studio](https://www.cacwise.com/studio): websites, stores, apps, AI and automation
 - [About](https://www.cacwise.com/about): founder Arti Mahto, principles, how we work
-- [Book a free audit call](https://www.cacwise.com/book-call): 30-minute call, free 20-point audit and 3 ad concepts
+- [Book a free audit call](https://www.cacwise.com/book-call): 15-minute call, free 20-point audit and 3 ad concepts
 - [CAC calculator](https://www.cacwise.com/cac-calculator): free tool to calculate CAC and break-even CAC
 - [Guides](https://www.cacwise.com/guides): practical guides on lowering CAC, Meta Conversions API, creative testing and break-even ROAS
 
