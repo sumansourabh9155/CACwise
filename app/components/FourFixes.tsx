@@ -45,7 +45,7 @@ const fixes: {
         { name: "Creator video · unboxing", tag: "Testing", tone: "test" },
         { name: "Static · offer bundle", tag: "Paused", tone: "paused" },
       ],
-      foot: "12–15 new creatives a month",
+      foot: "8+ new creatives a month",
     },
   },
   {

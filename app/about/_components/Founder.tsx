@@ -19,7 +19,7 @@ export default function Founder() {
       <div className="flex flex-col gap-[40px] md:flex-row md:items-start md:gap-[40px] lg:gap-[48px]">
         <div className="relative flex h-[360px] w-full shrink-0 items-center justify-center overflow-hidden rounded-[28px] bg-[#e9e5dd] md:h-auto md:w-[300px] md:self-stretch lg:mt-[17px] lg:h-[475px] lg:self-start lg:w-[380px]">
           {hasPhoto ? (
-            <Image src="/img/about/founder.jpg" alt="Arti Mahto, founder of CACwise" fill sizes="(min-width: 1024px) 380px, 100vw" className="object-cover" priority />
+            <Image src="/img/about/founder.jpg" alt="Arti Mahto, founder of CACwise" fill sizes="(min-width: 1024px) 380px, 100vw" className="object-cover object-[50%_22%]" priority />
           ) : (
             <span aria-hidden className="font-display text-[96px] font-extrabold tracking-[-4px] text-ink/15">AM</span>
           )}

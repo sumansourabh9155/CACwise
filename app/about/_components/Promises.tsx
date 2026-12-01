@@ -1,7 +1,7 @@
 import { SectionHead, container } from "../../components/ui";
 
 const cards = [
-  { big: "30 days", title: "Every creative delivered", body: "At least 12 new creatives a month, as agreed in your plan. Not live within 30 days? Month one is free.", bg: "bg-navy", t: "text-white", b: "text-navy-muted", c: "" },
+  { big: "30 days", title: "Every creative delivered", body: "At least 8 new creatives a month, as agreed in your plan. Not live within 30 days? Month one is free.", bg: "bg-navy", t: "text-white", b: "text-navy-muted", c: "" },
   { big: "Fridays", title: "An update every week", body: "Results, what we learned and what we test next, in 3 minutes.", bg: "bg-lavender", t: "text-[#1e0f55]", b: "text-[#3a2a78]", c: "" },
   { big: "100%", title: "Your accounts, your data", body: "We work inside your own accounts. Ad spend never passes through us.", bg: "bg-peach", t: "text-[#3a1606]", b: "text-[#5a2a12]", c: "" },
   { big: "3 months", title: "Then leave any month", body: "A 3-month minimum to test properly, then month to month.", bg: "bg-olive", t: "text-[#2d2f0a]", b: "text-[#4a4d17]", c: "" },

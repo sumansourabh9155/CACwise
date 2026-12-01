@@ -2,7 +2,7 @@ import { container } from "../../components/ui";
 
 const terms = [
   "A monthly fee, scoped to your ad spend and creative volume, in writing after your audit call.",
-  "At least 12 new creatives a month. If month one’s aren’t live within 30 days, month one is free.",
+  "At least 8 new creatives a month. If month one’s aren’t live within 30 days, month one is free.",
   "A 3-month minimum to test properly, then month to month.",
   "Ad spend is paid by you directly to Meta and Google.",
   "You own every ad account, pixel and creative.",

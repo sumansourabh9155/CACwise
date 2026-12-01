@@ -115,7 +115,7 @@ export function ThreeSteps() {
 
 /* ─────────── Four promises ─────────── */
 const promises = [
-  { title: "Every creative in 30 days", body: "At least 12 new creatives a month, as agreed in your plan. If month one’s creatives aren’t live within 30 days, month one is free.", Icon: ShieldCheckIcon, card: "bg-navy", t: "text-white", b: "text-navy-muted", icon: "bg-white/35 text-white" },
+  { title: "Every creative in 30 days", body: "At least 8 new creatives a month, as agreed in your plan. If month one’s creatives aren’t live within 30 days, month one is free.", Icon: ShieldCheckIcon, card: "bg-navy", t: "text-white", b: "text-navy-muted", icon: "bg-white/35 text-white" },
   { title: "An update every Friday", body: "A 3-minute video or WhatsApp note: results, what we learned, what we test next.", Icon: CalendarCheckIcon, card: "bg-lavender", t: "text-[#1e0f55]", b: "text-[#3a2a78]", icon: "bg-white/35 text-[#1e0f55]" },
   { title: "Your accounts, your data", body: "We work inside your own Meta, Google and store accounts. Ad spend never passes through us.", Icon: KeyIcon, card: "bg-peach", t: "text-[#3a1606]", b: "text-[#5a2a12]", icon: "bg-white/35 text-[#3a1606]" },
   { title: "Leave any month after three", body: "A 3-month minimum to test properly, then month to month. No long lock-ins.", Icon: LogInIcon, card: "bg-olive", t: "text-[#2d2f0a]", b: "text-[#4a4d17]", icon: "bg-white/35 text-[#2d2f0a]" },
@@ -190,7 +190,7 @@ export function FitNotAFit() {
 /* ─────────── Give-back programme ─────────── */
 export function GiveBackOffer() {
   const included = [
-    "Meta + Google ads with 12–15 new creatives a month",
+    "Meta + Google ads with 8+ new creatives a month",
     "The founder runs your account personally",
     "Tracking fixed in week two",
     "A Friday update every week and a monthly strategy call",
@@ -206,7 +206,7 @@ export function GiveBackOffer() {
       <SectionHead
         eyebrow="CACwise give-back · this month"
         title="Three projects, on us this month"
-        lead="Every month we set aside capacity to do real work, at no management fee, for brands we believe in. This month there are three places."
+        lead="We run your ads, ship 8+ new creatives a month and fix your tracking, so every new customer costs less. You only pay your ad spend. This month there are three places."
       />
       <div className="grid w-full grid-cols-1 gap-4 lg:grid-cols-[1.0fr_0.92fr]">
         <div className="flex flex-col gap-[26px] rounded-[24px] bg-navy px-6 pb-10 pt-10 sm:px-[39px]">
