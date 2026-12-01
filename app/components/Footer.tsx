@@ -25,6 +25,8 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
     title: "Company",
     links: [
       { label: "About", href: "/about" },
+      { label: "Guides", href: "/guides" },
+      { label: "CAC calculator", href: "/cac-calculator" },
       { label: "Privacy policy", href: "/privacy" },
     ],
   },

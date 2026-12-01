@@ -2,19 +2,10 @@
 
 import { useState } from "react";
 import { MinusIcon, PlusIcon } from "./icons";
+import { faqItems as items } from "./faq-data";
 import { Eyebrow, container } from "./ui";
 
-const items = [
-  { q: "Who owns the ad accounts?", a: "You do. We work inside your own Meta Business Manager, Google Ads, GA4 and your store or CRM, and you pay ad spend directly to the platforms." },
-  { q: "How fast will we see results?", a: "Tracking is fixed in week two and new creative goes live every week. Most brands see the first clear signals within the first month, with the real gains compounding through months two and three." },
-  { q: "Do you guarantee ROAS?", a: "No. We haven’t seen your data yet, and anyone who guarantees ROAS up front is guessing. We agree a break-even CAC after the audit and work to keep new-customer CAC under it." },
-  { q: "How much does it cost?", a: "This month, three brands take our work at no management fee for the first 90 days. After that, a monthly fee scoped to your ad spend and creative volume, always in writing before you commit." },
-  { q: "Who makes the ad creatives?", a: "Our in-house team: statics, UGC and creator videos, with the founder reviewing every concept before it goes live." },
-  { q: "How do you report?", a: "A 3-minute video or WhatsApp note every Friday, plus a monthly strategy call." },
-  { q: "How is CACwise different from a freelancer or an in-house hire?", a: "You get a whole team (strategy, creative, tracking and landing pages) led by the founder, for less than a single senior hire, with no long lock-in." },
-  { q: "What if CAC goes up?", a: "We tell you straight away, show you which leak is responsible, and change the plan. You can leave any month after the first three." },
-  { q: "Do you work with brands under $2,000 a month in ad spend?", a: "Not yet. Below $2,000 a month there isn’t enough data to test properly. Take the free audit and we’ll tell you what to fix on your own first." },
-];
+
 
 export default function Faq() {
   const [open, setOpen] = useState<number | null>(0);

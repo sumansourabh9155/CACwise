@@ -2,6 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { useState } from "react";
+import { track } from "../../lib/track";
 import { site } from "../../site";
 
 const sample = [
@@ -51,7 +52,7 @@ export default function ContactPanel() {
       if (res.ok) {
         form.reset();
         setStatus("sent");
-        window.gtag?.("event", "generate_lead", { method: "contact_form" });
+        track("generate_lead", { method: "contact_form", lead_type: "message" });
         return;
       }
       if (res.status === 503) {

@@ -19,3 +19,13 @@ Still needed (not in the code):
 The form on /book-call posts to `/api/contact`, which sends via Resend. Set `RESEND_API_KEY` (and optionally
 `CONTACT_TO`, `CONTACT_FROM`) in your host's environment (see `.env.example`). Until the key is set, the form
 falls back to opening the visitor's email app. Verify your sending domain in Resend before using `hello@cacwise.com` as the sender.
+
+## SEO
+Built in: unique title/description/canonical per page, Open Graph + Twitter cards, JSON-LD (Organization, WebSite,
+BreadcrumbList, FAQPage, Service, Article, WebApplication, Person), sitemap.xml, robots.txt, llms.txt, www redirect,
+en-IN, CAC calculator and 4 guides. To do after launch:
+- Add the site in Google Search Console (Domain property), submit https://www.cacwise.com/sitemap.xml, request indexing for the main pages.
+  Set `NEXT_PUBLIC_GSC_VERIFICATION` only if you use the HTML-tag method (DNS verification needs no code).
+- Same for Bing Webmaster Tools (`NEXT_PUBLIC_BING_VERIFICATION`).
+- Create a Google Business Profile (service-area business) and fill `site.linkedin` / `site.whatsapp` so Organization `sameAs` is complete.
+- Publish 2 guides a month; update `lastModified` dates in app/sitemap.ts.

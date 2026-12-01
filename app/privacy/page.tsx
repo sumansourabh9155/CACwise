@@ -3,11 +3,13 @@ import Footer from "../components/Footer";
 import Header from "../components/Header";
 import { Eyebrow, container } from "../components/ui";
 import { sections } from "./_components/content";
+import { pageMetadata } from "../seo";
 
-export const metadata: Metadata = {
-  title: "Privacy policy | CACwise",
-  description: "How CACwise collects, uses and protects your data.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Privacy Policy | CACwise",
+  description: "How CACwise collects, uses and protects your data, and the rights you have under India's DPDP Act.",
+  path: "/privacy",
+});
 
 function Deco({ src, size, rotate, className }: { src: string; size: number; rotate: number; className: string }) {
   return (

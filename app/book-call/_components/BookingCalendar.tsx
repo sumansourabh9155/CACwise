@@ -3,14 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { Suspense } from "react";
 import { InlineWidget, useCalendlyEventListener } from "react-calendly";
-
-declare global {
-  interface Window {
-    dataLayer?: Record<string, unknown>[];
-    fbq?: (...args: unknown[]) => void;
-    gtag?: (...args: unknown[]) => void;
-  }
-}
+import { track } from "../../lib/track";
 
 /** Inline Calendly booking. Also reports the booking as a conversion if ad tags are installed. */
 function Widget({ url }: { url: string }) {
@@ -18,7 +11,7 @@ function Widget({ url }: { url: string }) {
   const site = raw.replace(/^https?:\/\//i, "").replace(/[^a-z0-9.\-/_]/gi, "").slice(0, 60);
   useCalendlyEventListener({
     onEventScheduled: () => {
-      window.gtag?.("event", "generate_lead", { method: "calendly", lead_type: "audit_call" });
+      track("generate_lead", { method: "calendly", lead_type: "audit_call" });
       window.fbq?.("track", "Schedule");
     },
   });

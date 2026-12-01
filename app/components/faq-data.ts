@@ -1,0 +1,16 @@
+export const faqItems: { q: string; a: string }[] = [
+  { q: "What does CACwise do?", a: "CACwise is a founder-led performance marketing agency. We fix your conversion tracking, ship new Meta and Google ad creative every week and manage your campaigns so every new customer costs less. CACwise Studio also designs and builds websites, apps and AI tools." },
+  { q: "What is CAC and why does it matter?", a: "CAC (customer acquisition cost) is what you spend to win one new customer. If it rises above what a customer is worth to you, growth starts losing money. Our work is built around keeping new-customer CAC under your break-even line. You can work yours out with our free CAC calculator." },
+  { q: "Which ad platforms do you run?", a: "Meta (Facebook and Instagram) and Google (Search, Performance Max and YouTube) as standard, with LinkedIn Ads for B2B brands on request." },
+  { q: "Do you work with Shopify and D2C brands?", a: "Yes. We run accounts for online stores on Shopify, WooCommerce and custom builds, and for lead-generation businesses in any category." },
+  { q: "What is in the free 20-point audit?", a: "A review of your ad accounts, tracking, creative, landing page and account structure, with 20 checks and a fix for each, plus 3 ad concepts written for your product. It is yours to keep even if you don’t hire us." },
+  { q: "Who owns the ad accounts?", a: "You do. We work inside your own Meta Business Manager, Google Ads, GA4 and your store or CRM, and you pay ad spend directly to the platforms." },
+  { q: "How fast will we see results?", a: "Tracking is fixed in week two and new creative goes live every week. Most brands see the first clear signals within the first month, with the real gains compounding through months two and three." },
+  { q: "Do you guarantee ROAS?", a: "No. We haven’t seen your data yet, and anyone who guarantees ROAS up front is guessing. We agree a break-even CAC after the audit and work to keep new-customer CAC under it." },
+  { q: "How much does it cost?", a: "This month, three brands take our work at no management fee for the first 90 days. After that, a monthly fee scoped to your ad spend and creative volume, always in writing before you commit." },
+  { q: "Who makes the ad creatives?", a: "Our in-house team: statics, UGC and creator videos, with the founder reviewing every concept before it goes live." },
+  { q: "How do you report?", a: "A 3-minute video or WhatsApp note every Friday, plus a monthly strategy call." },
+  { q: "How is CACwise different from a freelancer or an in-house hire?", a: "You get a whole team (strategy, creative, tracking and landing pages) led by the founder, for less than a single senior hire, with no long lock-in." },
+  { q: "What if CAC goes up?", a: "We tell you straight away, show you which leak is responsible, and change the plan. You can leave any month after the first three." },
+  { q: "Do you work with brands under $2,000 a month in ad spend?", a: "Not yet. Below $2,000 a month there isn’t enough data to test properly. Take the free audit and we’ll tell you what to fix on your own first." },
+];

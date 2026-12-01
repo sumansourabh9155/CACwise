@@ -15,6 +15,8 @@ export const site = {
   founderLinkedin: "",
   /** Calendly event link, e.g. https://calendly.com/cacwise/audit-call */
   bookingUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/cacwise",
+  /** Google Tag Manager container ID */
+  gtmId: "GTM-PZ832W4B",
   /** Where every "Get my free audit" button goes */
   auditHref: "/book-call",
 };

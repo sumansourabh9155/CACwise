@@ -4,16 +4,21 @@ import ContactPanel from "./_components/ContactPanel";
 import DeeperAudit from "./_components/DeeperAudit";
 import HeroBooking from "./_components/HeroBooking";
 import NextSteps from "./_components/NextSteps";
+import JsonLd from "../components/JsonLd";
+import { breadcrumbSchema } from "../schema";
+import { pageMetadata } from "../seo";
 
-export const metadata: Metadata = {
-  title: "Book your free audit call | CACwise",
-  description: "Pick a 30-minute slot and we’ll walk you through your audit.",
-  alternates: { canonical: "/book-call" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Book a Free Ad Account Audit Call | CACwise",
+  description:
+    "Pick a 30-minute slot for your free 20-point ad account audit and 3 ad concepts. Founder-led, no obligation.",
+  path: "/book-call",
+});
 
 export default function BookCallPage() {
   return (
     <main>
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Book a call", path: "/book-call" }])} />
       <HeroBooking />
       <NextSteps />
       <DeeperAudit />

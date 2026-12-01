@@ -1,0 +1,15 @@
+# CACwise
+
+> CACwise is a founder-led performance marketing agency (India) that lowers customer acquisition cost (CAC). We fix conversion tracking, ship 8+ new Meta and Google ad creatives a month and run the campaigns. CACwise Studio designs and builds websites, apps and AI tools.
+
+## Main pages
+- [Home](https://www.cacwise.com/): what we do, how it works, FAQ
+- [Services](https://www.cacwise.com/services): Meta Ads, Google Ads, creative, tracking, CRO
+- [Studio](https://www.cacwise.com/studio): websites, stores, apps, AI and automation
+- [About](https://www.cacwise.com/about): founder Arti Mahto, principles, how we work
+- [Book a free audit call](https://www.cacwise.com/book-call): 30-minute call, free 20-point audit and 3 ad concepts
+- [CAC calculator](https://www.cacwise.com/cac-calculator): free tool to calculate CAC and break-even CAC
+- [Guides](https://www.cacwise.com/guides): practical guides on lowering CAC, Meta Conversions API, creative testing and break-even ROAS
+
+## Contact
+- hello@cacwise.com
