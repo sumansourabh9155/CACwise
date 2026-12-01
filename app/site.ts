@@ -5,7 +5,7 @@
  */
 export const site = {
   name: "CACwise",
-  url: "https://cacwise.com",
+  url: "https://www.cacwise.com",
   email: "hello@cacwise.com",
   /** Full link, e.g. https://wa.me/91XXXXXXXXXX */
   whatsapp: "",
@@ -16,7 +16,7 @@ export const site = {
   /** Calendly event link, e.g. https://calendly.com/cacwise/audit-call */
   bookingUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/cacwise",
   /** Where every "Get my free audit" button goes */
-  auditHref: "/thank-you",
+  auditHref: "/book-call",
 };
 
 /** The give-back programme: change here and it updates everywhere. */

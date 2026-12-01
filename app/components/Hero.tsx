@@ -134,7 +134,7 @@ export default function Hero() {
 
         <form
           id="audit"
-          action="/thank-you" method="get"
+          action="/book-call" method="get"
           className="mt-[26px] flex w-full max-w-[760px] flex-col gap-3 rounded-[25px] border border-white bg-white p-[9px] shadow-[0_18px_22px_-6px_rgba(32,28,24,0.2),0_2px_2px_rgba(32,28,24,0.04)] sm:h-[72px] sm:flex-row sm:items-center sm:gap-3 sm:pl-[25px]"
         >
           <SearchIcon size={20} className="hidden shrink-0 text-[#757575] sm:block" />

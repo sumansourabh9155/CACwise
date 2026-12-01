@@ -45,7 +45,7 @@ export default function PrivacyPage() {
             <img src="/img/privacy/hero-icon.svg" alt="" className="hidden size-[110px] md:block" />
           </div>
           <p className="mt-[17px] text-[17px] leading-[22px] text-secondary">
-            Last updated: <span>30 November 2026</span>
+            Last updated: <span>1 December 2026</span>
           </p>
         </div>
         <Deco src="/img/privacy/deco-ring.svg" size={160} rotate={-20} className="left-[-30px] top-[145px] min-[1400px]:block" />

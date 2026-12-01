@@ -15,6 +15,7 @@ import {
   XCircle,
 } from "./icons";
 import { offer } from "../site";
+import CurrentMonth from "./CurrentMonth";
 import { AuditButton, container, Eyebrow, SectionHead } from "./ui";
 
 const cardBase =
@@ -33,7 +34,7 @@ const leaks = [
   { n: "01", title: "Meta can’t see all your sales", body: "Without Conversions API, some orders never reach Meta. It then learns from the wrong buyers.", Art: LeakOne },
   { n: "02", title: "Your ads look the same", body: "Meta’s Andromeda system groups look-alike ads and shows fewer of them. Five versions of one idea act like one ad.", Art: LeakTwo },
   { n: "03", title: "Budget is spread too thin", body: "Dozens of small ad sets each get too little data to learn, so none of them can scale.", Art: LeakThree },
-  { n: "04", title: "The page loses the click", body: "53% of visits are abandoned when a page takes over 3 seconds to load. You paid for each one.", Art: LeakFour },
+  { n: "04", title: "The page loses the click", body: "More than half of mobile visits are abandoned when a page takes over 3 seconds to load (Google research). You paid for each one.", Art: LeakFour },
 ];
 
 export function SoundFamiliar() {
@@ -42,7 +43,7 @@ export function SoundFamiliar() {
       <SectionHead
         eyebrow="Sound familiar?"
         title="More ad spend, fewer new customers"
-        lead="Acquisition costs are rising 30–35% a year. When CAC climbs, the cause is usually one of four leaks."
+        lead="Customer acquisition costs have been climbing for years. When your CAC rises, the cause is usually one of four leaks."
       />
       <div className="grid w-full grid-cols-1 gap-[14px] sm:grid-cols-2 lg:grid-cols-4">
         {leaks.map(({ n, title, body, Art }) => (
@@ -204,7 +205,7 @@ export function GiveBackOffer() {
   return (
     <section className="mx-auto flex w-full max-w-[1160px] flex-col items-center gap-[40px] px-5 pt-[88px] md:pt-[132px] xl:px-0">
       <SectionHead
-        eyebrow="CACwise give-back · this month"
+        eyebrow={<>CACwise give-back · <CurrentMonth /></>}
         title="Three projects, on us this month"
         lead="We run your ads, ship 8+ new creatives a month and fix your tracking, so every new customer costs less. You only pay your ad spend. This month there are three places."
       />
@@ -215,7 +216,7 @@ export function GiveBackOffer() {
               <div className="flex items-center justify-between gap-4">
                 <p className="font-display text-[20px] font-bold tracking-[-0.3px] text-white">Give-back project</p>
                 <span className="rounded-[12.5px] bg-brand-hover px-[10.6px] py-[5px] text-[12px] font-bold text-white">
-                  {offer.spots} places this month
+                  {offer.spots} places · <CurrentMonth />
                 </span>
               </div>
               <p className="font-display text-[32px] font-bold leading-[1.05] tracking-[-1.6px] text-white sm:text-[40px] sm:leading-[42px]">

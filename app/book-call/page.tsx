@@ -6,12 +6,12 @@ import HeroBooking from "./_components/HeroBooking";
 import NextSteps from "./_components/NextSteps";
 
 export const metadata: Metadata = {
-  title: "You’re in. Now book your call. — CACwise",
+  title: "Book your free audit call | CACwise",
   description: "Pick a 30-minute slot and we’ll walk you through your audit.",
-  robots: { index: false },
+  alternates: { canonical: "/book-call" },
 };
 
-export default function ThankYouPage() {
+export default function BookCallPage() {
   return (
     <main>
       <HeroBooking />

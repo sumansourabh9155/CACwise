@@ -51,7 +51,7 @@ export default function HeroBooking() {
             <img src="/img/thank-you/check.svg" alt="" width={22} height={22} />
           </span>
           <h1 className="font-display text-[clamp(44px,12vw,80px)] font-extrabold leading-[1.02] tracking-[-0.035em] text-ink">
-            You’re in. Now book your call.
+            Book your free audit call.
           </h1>
           <SiteChip />
           <div className="flex flex-col gap-[18px]">
@@ -59,8 +59,8 @@ export default function HeroBooking() {
               Pick a 30-minute slot and we’ll walk you through your audit, or talk scope if you’re planning a build.
             </p>
             <p className="text-[15px] leading-[22.5px] text-secondary">
-              We reply within <b className="font-semibold text-ink">4 working hours</b> · audits are ready within{" "}
-              <b className="font-semibold text-ink">48 hours</b>
+              We reply within <b className="font-semibold text-ink">24 hours</b> · your audit is ready within{" "}
+              <b className="font-semibold text-ink">3 working days</b> of your call
             </p>
           </div>
         </div>

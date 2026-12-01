@@ -11,9 +11,9 @@ export const sections: { title: string; blocks: Block[] }[] = [
     blocks: [
       "When you fill in a form on this site:",
       [
-        "Your name, work email and WhatsApp number",
-        "Your website and monthly ad spend range",
-        "Anything you choose to write in the message box",
+        "Your name and work email",
+        "The website you enter and anything you choose to write in the message box",
+        "The details you give when you book a call, which are collected by Calendly",
       ],
       "When you visit the site, we and our tools collect:",
       [
@@ -43,7 +43,7 @@ export const sections: { title: string; blocks: Block[] }[] = [
   {
     title: "5. Who we share it with",
     blocks: [
-      "We never sell your data. We share it only with tools that help us run the service: HubSpot (CRM), Cal.com (scheduling), Google Workspace (email), WhatsApp Business, and Google and Meta for ad measurement. Each handles data under its own privacy terms.",
+      "We never sell your data. We share it only with tools that help us run the service: HubSpot (CRM), Calendly (scheduling), Resend (delivering messages from our contact form), Google Workspace (email), WhatsApp Business, and Google and Meta for ad measurement. Each handles data under its own privacy terms.",
     ],
   },
   {

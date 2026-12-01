@@ -101,7 +101,7 @@ const fixes: Fix[] = [
     icon: "fix-layout",
     label: "04 · Conversion",
     title: "More orders per click",
-    text: "53% of visits are abandoned when a page takes over 3 seconds. Faster pages and tested offers turn more paid clicks into customers.",
+    text: "More than half of mobile visits are abandoned when a page takes over 3 seconds. Faster pages and tested offers turn more paid clicks into customers.",
     bullets: [
       "Landing page recommendations from day one",
       "Page speed fixes for mobile",

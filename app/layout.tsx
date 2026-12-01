@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import Analytics from "./components/Analytics";
 import { site } from "./site";
 import "./globals.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} ${jakarta.variable} antialiased`}>
       <body className="min-h-screen bg-canvas font-sans text-ink">{children}
+        <Analytics />
       </body>
     </html>
   );

@@ -51,7 +51,7 @@ export default function ContactPanel() {
       if (res.ok) {
         form.reset();
         setStatus("sent");
-        window.dataLayer?.push({ event: "contact_submitted" });
+        window.gtag?.("event", "generate_lead", { method: "contact_form" });
         return;
       }
       if (res.status === 503) {
@@ -83,7 +83,7 @@ export default function ContactPanel() {
             </h2>
             <p className="max-w-[486px] text-[17px] leading-[1.55] text-[#3a3733] md:text-[18px] md:leading-[27.9px]">
               Questions, a build you’re planning, or just not ready to book a call? Send a note and a real person
-              replies within <b className="font-semibold text-ink">4 working hours</b>.
+              replies within <b className="font-semibold text-ink">24 hours</b>.
             </p>
 
             <div className="mt-2 max-w-[486px] rounded-[18px] bg-white p-[18px] shadow-[0_12px_15px_rgba(23,23,23,0.08)]">
@@ -140,7 +140,7 @@ export default function ContactPanel() {
               </button>
               {status === "sent" && (
                 <p role="status" className="text-center text-[13.5px] font-medium text-success-text">
-                  Thanks, message sent. We’ll reply within 4 working hours.
+                  Thanks, message sent. We’ll reply within 24 hours.
                 </p>
               )}
               {status === "mailto" && (

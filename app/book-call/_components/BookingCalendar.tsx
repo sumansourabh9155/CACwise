@@ -1,5 +1,7 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { InlineWidget, useCalendlyEventListener } from "react-calendly";
 
 declare global {
@@ -11,12 +13,13 @@ declare global {
 }
 
 /** Inline Calendly booking. Also reports the booking as a conversion if ad tags are installed. */
-export default function BookingCalendar({ url }: { url: string }) {
+function Widget({ url }: { url: string }) {
+  const raw = useSearchParams().get("site")?.trim() ?? "";
+  const site = raw.replace(/^https?:\/\//i, "").replace(/[^a-z0-9.\-/_]/gi, "").slice(0, 60);
   useCalendlyEventListener({
     onEventScheduled: () => {
-      window.dataLayer?.push({ event: "audit_booked" });
+      window.gtag?.("event", "generate_lead", { method: "calendly", lead_type: "audit_call" });
       window.fbq?.("track", "Schedule");
-      window.gtag?.("event", "generate_lead", { event_category: "audit_call" });
     },
   });
 
@@ -32,8 +35,17 @@ export default function BookingCalendar({ url }: { url: string }) {
           hideEventTypeDetails: false,
           hideGdprBanner: true,
         }}
+        prefill={site ? { customAnswers: { a1: site } } : undefined}
         iframeTitle="Book a 30-minute audit call"
       />
     </div>
+  );
+}
+
+export default function BookingCalendar({ url }: { url: string }) {
+  return (
+    <Suspense fallback={<div id="booking-calendar" className="h-[560px] rounded-[18px] bg-white" />}>
+      <Widget url={url} />
+    </Suspense>
   );
 }
