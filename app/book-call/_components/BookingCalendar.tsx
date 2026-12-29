@@ -22,9 +22,9 @@ function Widget({ url }: { url: string }) {
         url={url}
         styles={{ height: "700px", minWidth: "0", width: "100%" }}
         pageSettings={{
-          backgroundColor: "ffffff",
-          primaryColor: "ff4d00",
-          textColor: "171717",
+          backgroundColor: "0d0d0d",
+          primaryColor: "fd7140",
+          textColor: "f2f2f0",
           hideEventTypeDetails: false,
           hideGdprBanner: true,
         }}

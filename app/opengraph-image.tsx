@@ -15,18 +15,18 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "linear-gradient(180deg,#faf9f6 0%,#d4e7e9 60%,#d5d591 100%)",
+          background: "#0d0d0d",
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ fontSize: 44, fontWeight: 800, color: "#171717", display: "flex" }}>
+        <div style={{ fontSize: 44, fontWeight: 800, color: "#f2f2f0", display: "flex" }}>
           CAC<span style={{ fontWeight: 500 }}>wise</span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", fontSize: 92, fontWeight: 800, lineHeight: 1.02, letterSpacing: -3 }}>
-          <span style={{ color: "#171717" }}>Scale your ad spend.</span>
-          <span style={{ color: "#ff6a3a" }}>Not your CAC.</span>
+          <span style={{ color: "#f2f2f0" }}>Scale your ad spend.</span>
+          <span style={{ color: "#fd7140" }}>Not your CAC.</span>
         </div>
-        <div style={{ fontSize: 30, color: "#45423d", display: "flex" }}>Free 20-point audit · cacwise.com</div>
+        <div style={{ fontSize: 30, color: "#bdbbb5", display: "flex" }}>Free 20-point audit · cacwise.com</div>
       </div>
     ),
     size,

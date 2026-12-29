@@ -24,7 +24,7 @@ export default function Header() {
         <div className="flex h-12 items-stretch md:h-14">
           <Link href="/" aria-label="CACwise home" onClick={close} className="flex shrink-0 items-center gap-2 bg-black px-3 text-[22px] tracking-[-0.04em] text-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/mark.svg" alt="" width={22} height={22} />
+            <img src="/img/mark-v2.svg" alt="" width={22} height={22} />
             CACwise
           </Link>
           <Link href="/book-call" onClick={close} className={`flex min-w-0 flex-1 items-center justify-end gap-3 px-4 text-[14px] md:max-w-[34%] ${bar}`}>

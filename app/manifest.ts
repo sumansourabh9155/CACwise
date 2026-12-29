@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Founder-led Meta & Google ads agency that lowers your CAC.",
     start_url: "/",
     display: "browser",
-    background_color: "#faf9f6",
-    theme_color: "#faf9f6",
+    background_color: "#0d0d0d",
+    theme_color: "#0d0d0d",
     icons: [
       { src: "/icon.png", sizes: "512x512", type: "image/png" },
       { src: "/apple-icon.png", sizes: "180x180", type: "image/png" },

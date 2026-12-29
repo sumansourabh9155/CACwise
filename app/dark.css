@@ -1,0 +1,48 @@
+/*
+ * The site is dark. "black" in the class names is the design's ink colour (text and rules),
+ * so it is turned light here, and "white" page surfaces are turned dark.
+ */
+:root {
+  color-scheme: dark;
+  --color-black: #f2f2f0;
+  --theme-ink: #f2f2f0;
+  --theme-body: #bdbbb5;
+  --theme-muted: #a3a09a;
+  --theme-success-text: #7ee0a0;
+  --color-canvas: #0d0d0d;
+  --color-surface-muted: #222222;
+  --color-line: #3a3a38;
+}
+
+/* Page surfaces go dark; the former black blocks sit one step lighter. */
+.bg-white { background-color: #0d0d0d; }
+.bg-black, .bg-ink { background-color: #1b1b1b; }
+.bg-\[\#f5f7f9\] { background-color: #1b1b1b; }
+.text-\[\#333\], .text-\[\#444\], .text-\[\#555\] { color: #c4c2bd; }
+.hover\:bg-\[\#f5f7f9\]:hover, .focus\:bg-\[\#f5f7f9\]:focus { background-color: #222222; }
+.hover\:bg-\[\#262626\]:hover { background-color: #262626; }
+
+/* Orange, lilac and sage blocks keep their colour, so their text stays dark. */
+[style*="background"], .bg-\[\#fd7140\], .bg-\[\#cfaafe\], .bg-\[\#e8d9ff\] {
+  --color-black: #0d0d0d;
+  --theme-ink: #0d0d0d;
+  --theme-body: #2b2a27;
+  --theme-muted: #3d3b37;
+  color: #0d0d0d;
+}
+
+/* Grey text inside a coloured block stays dark too. */
+[style*="background"]:not([style*="#f5f7f9"], [style*="245, 247, 249"]) :is(.text-\[\#333\], .text-\[\#444\], .text-\[\#555\]) { color: #2b2a27; }
+
+/* The off-white blocks become dark grey instead. */
+[style*="#f5f7f9"], [style*="245, 247, 249"] {
+  --color-black: #f2f2f0;
+  --theme-ink: #f2f2f0;
+  --theme-body: #bdbbb5;
+  --theme-muted: #a3a09a;
+  background: #1b1b1b !important;
+  color: #f2f2f0;
+}
+
+/* The calculator's "your CAC" bar is near-black; flip it so it shows. */
+div[style*="background: rgb(13, 13, 13)"], div[style*="background:#0d0d0d"] { background: #f2f2f0 !important; }

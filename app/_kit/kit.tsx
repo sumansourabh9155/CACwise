@@ -274,7 +274,7 @@ export function CtaBand({
         ) : (
           <>
             <form action="/book-call" className="mt-4 flex w-full max-w-[560px] flex-col sm:flex-row">
-              <input name="site" aria-label="Your website" placeholder="Your website" className="min-w-0 flex-1 bg-white px-4 py-4 text-[16px] text-black outline-none placeholder:text-[#666]" />
+              <input name="site" aria-label="Your website" placeholder="Your website" className="min-w-0 flex-1 border border-white/50 bg-white px-4 py-4 text-[16px] text-black outline-none placeholder:text-[#8f8d88] focus:border-[#fd7140]" />
               <button type="submit" className="bg-[#fd7140] px-6 py-4 text-[16px] text-black transition-opacity hover:opacity-85">
                 Get my free audit
               </button>

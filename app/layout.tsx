@@ -7,6 +7,7 @@ import JsonLd from "./components/JsonLd";
 import { organizationSchema, websiteSchema } from "./schema";
 import { site } from "./site";
 import "./globals.css";
+import "./dark.css";
 
 const sans = Inter_Tight({ variable: "--font-site", subsets: ["latin"] });
 const mono = IBM_Plex_Mono({ variable: "--font-site-mono", subsets: ["latin"], weight: ["400", "500"] });
@@ -58,14 +59,14 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#ffffff",
+  themeColor: "#0d0d0d",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-IN" className={`${sans.variable} ${mono.variable} antialiased`}>
       {/* Extensions such as Grammarly add attributes to <body> before React loads. This ignores that, on this tag only. */}
-      <body suppressHydrationWarning className="min-h-screen bg-white text-[#0d0d0d] [font-family:var(--font-site),sans-serif] [&_.font-mono-site]:[font-family:var(--font-site-mono),monospace] [&_h1]:[font-family:inherit] [&_h1]:font-medium [&_h2]:[font-family:inherit] [&_h2]:font-medium [&_h3]:[font-family:inherit] [&_h3]:font-medium">
+      <body suppressHydrationWarning className="min-h-screen bg-white text-black [font-family:var(--font-site),sans-serif] [&_.font-mono-site]:[font-family:var(--font-site-mono),monospace] [&_h1]:[font-family:inherit] [&_h1]:font-medium [&_h2]:[font-family:inherit] [&_h2]:font-medium [&_h3]:[font-family:inherit] [&_h3]:font-medium">
         <Header />
         <main>{children}</main>
         <Footer />
