@@ -2,7 +2,6 @@ import JsonLd from "./components/JsonLd";
 import { pageMetadata } from "./seo";
 import { faqSchema } from "./schema";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { faqItems } from "./components/faq-data";
 import { offer } from "./site";
 import Logo from "./_kit/Logo";
@@ -88,26 +87,6 @@ export default function TrialHome() {
           <Numbered items={leaks} />
         </div>
       </Ruled>
-
-      <section className={`${bleed} py-3 md:py-10`}>
-        <figure className="grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-          <div className="flex flex-col justify-between gap-6 bg-black p-4 text-white md:p-[22px]">
-            <span aria-hidden className="text-[64px] leading-[0.6]">“</span>
-            <div className="relative aspect-[4/5] w-full max-w-[260px] self-center md:max-w-[clamp(260px,22vw,480px)]">
-              <Image src="/img/about/founder.jpg" alt="Arti Mahto, founder of CACwise" fill sizes="(min-width: 768px) 25vw, 260px" className="object-cover object-[50%_22%]" />
-            </div>
-            <figcaption>
-              <p className="text-[15px]">Arti Mahto</p>
-              <Label className="mt-1 text-[#8a8a8a]">Founder, CACwise</Label>
-            </figcaption>
-          </div>
-          <blockquote className="p-4 md:p-[22px]" style={{ background: C.sage }}>
-            <p className="max-w-[640px] text-[30px] leading-[1.1] tracking-[-0.02em] md:text-[46px]">
-              Brands were paying more every quarter for each new customer, while tracking, creative and campaigns sat with different people who rarely talked.
-            </p>
-          </blockquote>
-        </figure>
-      </section>
 
       <Ruled className="!pb-2">
         <h2 className={h2}>Four fixes, run every week.<br />Each one closes a leak.</h2>
