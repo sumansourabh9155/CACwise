@@ -60,7 +60,7 @@ export default function TrialHome() {
           </>
         }
       >
-        <ButtonLink tone="orange">Get my free audit</ButtonLink>
+        <ButtonLink tone="orange">Talk to expert</ButtonLink>
         <p className="mt-3 max-w-[520px] text-[15px] leading-[1.45]">
           <strong className="font-medium">{offerLine}.</strong> You pay only your ad spend.
         </p>
@@ -144,7 +144,7 @@ export default function TrialHome() {
                   ))}
                 </ul>
                 <div className="mt-4">
-                  <ButtonLink>Get my free audit</ButtonLink>
+                  <ButtonLink>Talk to expert</ButtonLink>
                 </div>
               </div>
             </div>

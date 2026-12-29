@@ -211,6 +211,9 @@ export function Stats({ label, lead, items }: { label: string; lead: string; ite
               <p className="text-[48px] leading-none tracking-[-0.035em] xl:text-[62px]">{big}</p>
               <h3 className="mt-8 text-[15px]">{t}</h3>
               <p className="mt-2 text-[14px] leading-[1.55] text-[#b5b5b5]">{b}</p>
+              {b.includes("month one is free") && (
+                <Link href="/services#guarantee" className="mt-3 inline-block py-1 text-[14px] underline underline-offset-4">Read the terms</Link>
+              )}
             </div>
           ))}
         </div>
@@ -276,7 +279,7 @@ export function CtaBand({
             <form action="/book-call" className="mt-4 flex w-full max-w-[560px] flex-col sm:flex-row">
               <input name="site" aria-label="Your website" placeholder="Your website" className="min-w-0 flex-1 border border-white/50 bg-white px-4 py-4 text-[16px] text-black outline-none placeholder:text-[#8f8d88] focus:border-[#fd7140]" />
               <button type="submit" className="bg-[#fd7140] px-6 py-4 text-[16px] text-black transition-opacity hover:opacity-85">
-                Get my free audit
+                Talk to expert
               </button>
             </form>
             <p className="text-[13px] text-[#a3a3a3]">{offerLine}.</p>

@@ -28,7 +28,7 @@ export default function Header() {
             CACwise
           </Link>
           <Link href="/book-call" onClick={close} className={`flex min-w-0 flex-1 items-center justify-end gap-3 px-4 text-[14px] md:max-w-[34%] ${bar}`}>
-            <span className="truncate">Get my free audit</span>
+            <span className="truncate">Talk to expert</span>
             <span aria-hidden className="text-[20px] leading-none">+</span>
           </Link>
           <nav aria-label="Main" className="ml-auto hidden items-center gap-10 pl-8 pr-[22px] text-[14px] md:flex lg:gap-14">

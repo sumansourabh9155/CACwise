@@ -29,7 +29,7 @@ export default function TrialPrivacy() {
     <>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Privacy policy", path: "/privacy" }])} />
       <Banner shape="wave" palette="sage" className="h-[140px] md:h-[max(200px,10vw)]" />
-      <Title title="Privacy policy" foot={<Label>Last updated: 1 December 2026</Label>} />
+      <Title title="Privacy policy" foot={<Label>Last updated: 29 December 2026</Label>} />
       <Ruled label="Legal">
         {sections.map((s) => (
           <article key={s.title} className={`${split} border-b border-black/30 py-8 first:pt-0`}>

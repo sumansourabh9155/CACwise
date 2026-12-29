@@ -26,7 +26,7 @@ const schema = [
 
 const levers = [
   ["Landing pages + conversion", "Pages built for your ad traffic, then A/B tested on headlines, offers and layout."],
-  ["SEO + AI search", "Rank on Google and get recommended by ChatGPT, Perplexity and Google AI answers."],
+  ["SEO + AI search", "Improve how you show up on Google and in AI answers such as ChatGPT and Perplexity. No one can guarantee placement."],
   ["LinkedIn Ads for B2B", "Reach decision-makers by role and company, with lead forms that sync to your CRM."],
   ["Email + WhatsApp flows", "Welcome, abandoned-cart and win-back flows that turn first buyers into repeat buyers."],
   ["Click-to-WhatsApp", "Ads that open a WhatsApp chat, with instant replies and lead qualification."],
@@ -36,10 +36,17 @@ const levers = [
 
 const terms = [
   ["A monthly fee", "Scoped to your ad spend and creative volume, in writing after your audit call."],
-  ["At least 8 new creatives", "Every month. If month one’s aren’t live within 30 days, month one is free."],
+  ["At least 8 new creatives", "Every month. If month one’s aren’t live within 30 days, month one is free. Terms below."],
   ["3-month minimum", "Long enough to test properly, then month to month."],
   ["Ad spend", "Paid by you directly to Meta and Google."],
   ["Ownership", "You own every ad account, pixel and creative."],
+] as const;
+
+const guarantee = [
+  ["What counts", "A new static or video ad, ready to run. Resized copies of the same ad don’t count."],
+  ["When 30 days starts", "The day we have access to your ad accounts, your brand assets and product details."],
+  ["Your part", "Approve or comment within 2 working days. Any extra waiting time is added to the 30 days."],
+  ["What “free” means", "No management fee for month one. Ad spend paid to Meta or Google isn’t refunded."],
 ] as const;
 
 const weekly = [
@@ -68,7 +75,7 @@ export default function TrialServices() {
       />
 
       {fixes.map((f, i) => (
-        <Chapter key={f.id} id={f.id} num={`0${i + 1}`} name={f.name} title={f.title} text={f.text} cover={f.cover} cta="Get my free audit" href="/book-call" color={f.color} shape={f.shape} palette={f.palette} />
+        <Chapter key={f.id} id={f.id} num={`0${i + 1}`} name={f.name} title={f.title} text={f.text} cover={f.cover} cta="Talk to expert" href="/book-call" color={f.color} shape={f.shape} palette={f.palette} />
       ))}
 
       <Ruled label="Extra levers">
@@ -89,6 +96,13 @@ export default function TrialServices() {
           </div>
         </div>
       </section>
+
+      <Ruled id="guarantee" label="Creative guarantee">
+        <div className={split}>
+          <h2 className={h2}>8 creatives in 30 days,<br />or month one is free</h2>
+          <Table head={["Term", "What it means"]} rows={guarantee} />
+        </div>
+      </Ruled>
 
       <Ruled label="Every week">
         <div className={split}>

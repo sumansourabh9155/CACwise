@@ -43,7 +43,7 @@ export const sections: { title: string; blocks: Block[] }[] = [
   {
     title: "5. Who we share it with",
     blocks: [
-      "We never sell your data. We share it only with tools that help us run the service: HubSpot (CRM), Calendly (scheduling), Resend (delivering messages from our contact form), Google Workspace (email), WhatsApp Business, and Google and Meta for ad measurement. Each handles data under its own privacy terms.",
+      "We never sell your data. We share it only with tools that help us run the service: Calendly (scheduling), Resend (delivering messages from our contact form), Google Workspace (email and our record of enquiries), WhatsApp Business, and Google and Meta for ad measurement. Each handles data under its own privacy terms.",
     ],
   },
   {

@@ -22,9 +22,6 @@ function Widget({ url }: { url: string }) {
         url={url}
         styles={{ height: "700px", minWidth: "0", width: "100%" }}
         pageSettings={{
-          backgroundColor: "0d0d0d",
-          primaryColor: "fd7140",
-          textColor: "f2f2f0",
           hideEventTypeDetails: false,
           hideGdprBanner: true,
         }}
@@ -37,7 +34,7 @@ function Widget({ url }: { url: string }) {
 
 export default function BookingCalendar({ url }: { url: string }) {
   return (
-    <Suspense fallback={<div id="booking-calendar" className="h-[560px] rounded-[18px] bg-white" />}>
+    <Suspense fallback={<div id="booking-calendar" className="h-[700px] rounded-[18px] bg-white" />}>
       <Widget url={url} />
     </Suspense>
   );

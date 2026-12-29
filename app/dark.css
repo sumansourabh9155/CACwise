@@ -46,3 +46,9 @@
 
 /* The calculator's "your CAC" bar is near-black; flip it so it shows. */
 div[style*="background: rgb(13, 13, 13)"], div[style*="background:#0d0d0d"] { background: #f2f2f0 !important; }
+
+/*
+ * Calendly ignores colour settings on this account, so its light page is inverted to match.
+ * If you pass Calendly dark colours later, remove this or it will turn light again.
+ */
+#booking-calendar iframe { filter: invert(0.945) hue-rotate(180deg); }

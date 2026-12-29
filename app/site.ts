@@ -17,10 +17,10 @@ export const site = {
   /** Founder's own LinkedIn profile, used on the About page */
   founderLinkedin: "",
   /** Calendly event link, e.g. https://calendly.com/cacwise/audit-call */
-  bookingUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/cacwise",
+  bookingUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "https://calendly.com/cacwise/30min",
   /** Google Tag Manager container ID */
   gtmId: "GTM-PZ832W4B",
-  /** Where every "Get my free audit" button goes */
+  /** Where every "Talk to expert" button goes */
   auditHref: "/book-call",
 };
 
