@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { useId, useMemo, useState } from "react";
+import { ButtonLink, C } from "../_kit/kit";
 
 const currencies = [
   { code: "USD", symbol: "$", locale: "en-US" },
@@ -74,18 +74,18 @@ export default function Calculator() {
   const pct = (v: number | null) => (v !== null && r.scale > 0 ? Math.max(2, (v / r.scale) * 100) : 0);
 
   const tone = {
-    healthy: "bg-success-bg text-success-text",
-    tight: "bg-peach-50 text-brand-hover",
-    losing: "bg-[#fde4e1] text-[#a4291c]",
-    none: "bg-surface-muted text-muted",
+    healthy: "bg-[#e4f6ea] text-[#11643a]",
+    tight: "bg-[#e8d9ff] text-black",
+    losing: "bg-[#ffe3d9] text-[#8f2410]",
+    none: "bg-[#f5f7f9] text-body",
   }[r.status];
   const label = { healthy: "Healthy", tight: "Tight", losing: "Losing money", none: "Waiting for inputs" }[r.status];
 
-  const card = "rounded-[20px] border border-[rgba(18,18,18,0.04)] bg-white card-shadow";
+  const card = "min-w-0 border border-black/30 bg-white";
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
         <form className={`${card} flex flex-col gap-5 p-5 sm:p-7`} onSubmit={(e) => e.preventDefault()} aria-label="CAC calculator inputs">
           <div className="flex flex-col gap-[6px]">
             <label htmlFor={`${uid}-cur`} className="text-[14px] font-semibold text-ink">
@@ -115,7 +115,7 @@ export default function Calculator() {
         </form>
 
         <section className={`${card} flex flex-col gap-5 p-5 sm:p-7`} aria-labelledby={`${uid}-res`}>
-          <h2 id={`${uid}-res`} className="font-display text-[22px] font-extrabold tracking-[-0.5px] text-ink">
+          <h2 id={`${uid}-res`} className="text-[26px] leading-[1.2]">
             Your results
           </h2>
           <div aria-live="polite" className="flex flex-col gap-5">
@@ -125,7 +125,7 @@ export default function Calculator() {
               <Stat title="Break-even CAC, with repeats" value={r.repeatBE !== null ? money(r.repeatBE) : "n/a"} />
             </div>
 
-            <div className={`rounded-[14px] px-4 py-3 ${tone}`}>
+            <div className={`px-4 py-3 ${tone}`}>
               <p className="text-[13px] font-semibold uppercase tracking-[1px]">{label}</p>
               <p className="mt-1 text-[15px] leading-[1.5]">{r.verdict}</p>
             </div>
@@ -135,10 +135,10 @@ export default function Calculator() {
                 ? `Bar chart. CAC ${money(r.cac)}${r.firstBE !== null ? `, first-order break-even ${money(r.firstBE)}` : ""}${r.repeatBE !== null ? `, break-even with repeat orders ${money(r.repeatBE)}` : ""}.`
                 : "Bar chart waiting for inputs."
             }>
-              <Bar name="Your CAC" value={r.cac} width={pct(r.cac)} color={r.status === "losing" ? "#ff4d00" : "#171717"} money={money} />
-              <Bar name="Break-even, first order" value={r.firstBE} width={pct(r.firstBE)} color="#d5d591" money={money} />
+              <Bar name="Your CAC" value={r.cac} width={pct(r.cac)} color={r.status === "losing" ? C.orange : C.ink} money={money} />
+              <Bar name="Break-even, first order" value={r.firstBE} width={pct(r.firstBE)} color={C.sage} money={money} />
               {r.repeatBE !== null && (
-                <Bar name="Break-even, with repeats" value={r.repeatBE} width={pct(r.repeatBE)} color="#c4b8e2" money={money} />
+                <Bar name="Break-even, with repeats" value={r.repeatBE} width={pct(r.repeatBE)} color={C.lilac} money={money} />
               )}
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function Calculator() {
       </div>
 
       <section className={`${card} p-5 sm:p-7`} aria-labelledby={`${uid}-f`}>
-        <h2 id={`${uid}-f`} className="font-display text-[20px] font-extrabold tracking-[-0.4px] text-ink">
+        <h2 id={`${uid}-f`} className="text-[24px] leading-[1.25]">
           The formulas behind the numbers
         </h2>
         <ul className="mt-3 grid gap-2 text-[15px] leading-[1.55] text-body md:grid-cols-3">
@@ -160,24 +160,19 @@ export default function Calculator() {
             <strong className="text-ink">Break-even CAC, with repeats</strong> = average order value x gross margin x orders per customer
           </li>
         </ul>
-        <p className="mt-3 text-[13px] text-muted">Everything runs in your browser. Nothing you type is sent or stored anywhere.</p>
+        <p className="mt-3 text-[13px] text-body">Everything runs in your browser. Nothing you type is sent or stored anywhere.</p>
       </section>
 
-      <section className="flex flex-col items-start justify-between gap-5 rounded-[20px] bg-navy p-6 sm:p-8 md:flex-row md:items-center">
+      <section className="flex flex-col items-start justify-between gap-5 p-6 sm:p-8 md:flex-row md:items-center" style={{ background: C.lilac }}>
         <div className="max-w-[620px]">
-          <p className="font-display text-[24px] font-extrabold leading-[1.15] tracking-[-0.6px] text-white sm:text-[30px]">
+          <p className="text-[28px] leading-[1.15] sm:text-[34px]">
             Want this number lower?
           </p>
-          <p className="mt-2 text-[16px] leading-[1.5] text-navy-muted">
+          <p className="mt-2 text-[16px] leading-[1.5] text-body">
             Book a free audit and we will show you where your tracking, creative and campaign structure are inflating CAC.
           </p>
         </div>
-        <Link
-          href="/book-call"
-          className="btn-light inline-flex items-center justify-center whitespace-nowrap rounded-[16px] px-6 py-4 text-[16px]"
-        >
-          Get my free audit
-        </Link>
+        <ButtonLink>Get my free audit</ButtonLink>
       </section>
     </div>
   );
@@ -185,9 +180,9 @@ export default function Calculator() {
 
 function Stat({ title, value, accent }: { title: string; value: string; accent?: boolean }) {
   return (
-    <div className={`rounded-[14px] p-4 ${accent ? "bg-ink text-white" : "bg-surface-muted text-ink"}`}>
-      <p className={`text-[12.5px] leading-[1.3] ${accent ? "text-white/70" : "text-muted"}`}>{title}</p>
-      <p className="mt-1 break-words font-display text-[26px] font-extrabold tracking-[-0.8px]">{value}</p>
+    <div className={`min-w-0 p-4 ${accent ? "bg-ink text-white" : "bg-[#f5f7f9] text-ink"}`}>
+      <p className={`text-[12.5px] leading-[1.3] ${accent ? "text-white/70" : "text-body"}`}>{title}</p>
+      <p className="mt-1 break-words text-[26px] font-semibold tracking-[-0.8px]">{value}</p>
     </div>
   );
 }
@@ -211,15 +206,15 @@ function Bar({
         <span>{name}</span>
         <span className="font-semibold text-ink">{value !== null ? money(value) : "n/a"}</span>
       </div>
-      <div className="mt-1 h-[14px] w-full overflow-hidden rounded-full bg-sand">
-        <div className="h-full rounded-full transition-[width] duration-300" style={{ width: `${width}%`, background: color }} />
+      <div className="mt-1 h-[14px] w-full overflow-hidden bg-[#f5f7f9]">
+        <div className="h-full transition-[width] duration-300" style={{ width: `${width}%`, background: color }} />
       </div>
     </div>
   );
 }
 
 const fieldCls =
-  "w-full rounded-[12px] border border-line bg-white px-4 py-3 text-[16px] text-ink placeholder:text-subtle focus:border-brand";
+  "w-full min-w-0 rounded-none border border-black/40 bg-white px-4 py-3 text-[16px] text-ink focus:bg-[#f5f7f9]";
 
 function Field({
   uid,
@@ -247,7 +242,7 @@ function Field({
       </label>
       <div className="relative">
         {prefix && (
-          <span aria-hidden className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted">
+          <span aria-hidden className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-body">
             {prefix}
           </span>
         )}
@@ -262,13 +257,13 @@ function Field({
           className={`${fieldCls} ${prefix ? "pl-9" : ""} ${suffix ? "pr-12" : ""}`}
         />
         {suffix && (
-          <span aria-hidden className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-muted">
+          <span aria-hidden className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-body">
             {suffix}
           </span>
         )}
       </div>
       {hint && (
-        <p id={`${uid}-${id}-h`} className="text-[13px] leading-[1.4] text-muted">
+        <p id={`${uid}-${id}-h`} className="text-[13px] leading-[1.4] text-body">
           {hint}
         </p>
       )}

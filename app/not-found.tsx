@@ -1,28 +1,15 @@
-import Link from "next/link";
-import Footer from "./components/Footer";
-import Header from "./components/Header";
-import { AuditButton } from "./components/ui";
+import { ButtonLink, RowLink, wrap } from "./_kit/kit";
 
 export default function NotFound() {
   return (
-    <>
-      <div className="px-4 pt-4">
-        <Header active="None" />
+    <section className={`${wrap} flex min-h-[60vh] flex-col items-start justify-center gap-6 py-20`}>
+      <p className="font-mono-site text-[12px] uppercase">404</p>
+      <h1 className="max-w-[720px] text-[46px] leading-[0.98] tracking-[-0.035em] md:text-[80px]">That page took a wrong turn</h1>
+      <p className="max-w-[460px] text-[17px] leading-[1.55]">The page you’re looking for doesn’t exist. Head back home, or start with a free audit.</p>
+      <ButtonLink tone="orange">Get my free audit</ButtonLink>
+      <div className="w-full max-w-[460px]">
+        <RowLink href="/">Back to home</RowLink>
       </div>
-      <main className="mx-auto flex min-h-[60vh] max-w-[620px] flex-col items-center justify-center gap-6 px-5 py-24 text-center">
-        <p className="eyebrow">404</p>
-        <h1 className="h2">That page took a wrong turn</h1>
-        <p className="text-[17px] leading-[26px] text-body">
-          The page you’re looking for doesn’t exist. Head back home, or start with a free audit.
-        </p>
-        <div className="flex flex-col items-center gap-4 sm:flex-row">
-          <AuditButton className="px-[26px] py-[17px] text-[16px] leading-none" arrow />
-          <Link href="/" className="text-[15px] font-semibold text-ink underline">
-            Back to home
-          </Link>
-        </div>
-      </main>
-      <Footer />
-    </>
+    </section>
   );
 }

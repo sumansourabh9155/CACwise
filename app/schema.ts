@@ -18,6 +18,7 @@ export const organizationSchema = {
   description:
     "Founder-led performance marketing agency. We fix tracking, ship new ad creative every week and run Meta and Google ads so every new customer costs less. CACwise Studio designs and builds websites, apps and AI tools.",
   email: site.email,
+  telephone: site.phoneHref.replace("tel:", ""),
   founder: { "@type": "Person", name: "Arti Mahto", jobTitle: "Founder" },
   areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
   knowsAbout: [

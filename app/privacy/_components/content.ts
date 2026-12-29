@@ -12,7 +12,7 @@ export const sections: { title: string; blocks: Block[] }[] = [
       "When you fill in a form on this site:",
       [
         "Your name and work email",
-        "The website you enter and anything you choose to write in the message box",
+        "The website you enter, your monthly ad spend range if you choose one, and anything you write in the message box",
         "The details you give when you book a call, which are collected by Calendly",
       ],
       "When you visit the site, we and our tools collect:",

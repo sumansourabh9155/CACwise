@@ -1,21 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { IBM_Plex_Mono, Inter_Tight } from "next/font/google";
+import Footer from "./_kit/Footer";
+import Header from "./_kit/Header";
 import Analytics from "./components/Analytics";
 import JsonLd from "./components/JsonLd";
 import { organizationSchema, websiteSchema } from "./schema";
 import { site } from "./site";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-});
+const sans = Inter_Tight({ variable: "--font-site", subsets: ["latin"] });
+const mono = IBM_Plex_Mono({ variable: "--font-site-mono", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -64,13 +58,16 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#faf9f6",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" className={`${inter.variable} ${jakarta.variable} antialiased`}>
-      <body className="min-h-screen bg-canvas font-sans text-ink">{children}
+    <html lang="en-IN" className={`${sans.variable} ${mono.variable} antialiased`}>
+      <body className="min-h-screen bg-white text-[#0d0d0d] [font-family:var(--font-site),sans-serif] [&_.font-mono-site]:[font-family:var(--font-site-mono),monospace] [&_h1]:[font-family:inherit] [&_h1]:font-medium [&_h2]:[font-family:inherit] [&_h2]:font-medium [&_h3]:[font-family:inherit] [&_h3]:font-medium">
+        <Header />
+        <main>{children}</main>
+        <Footer />
         <JsonLd data={[organizationSchema, websiteSchema]} />
         <Analytics />
       </body>

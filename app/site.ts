@@ -7,8 +7,11 @@ export const site = {
   name: "CACwise",
   url: "https://www.cacwise.com",
   email: "hello@cacwise.com",
-  /** Full link, e.g. https://wa.me/91XXXXXXXXXX */
-  whatsapp: "",
+  /** Shown as written; phoneHref is what a tap dials */
+  phone: "+91 95235 33329",
+  phoneHref: "tel:+919523533329",
+  /** Opens a WhatsApp chat with the number above */
+  whatsapp: "https://wa.me/919523533329",
   /** Full link, e.g. https://www.linkedin.com/company/cacwise */
   linkedin: "",
   /** Founder's own LinkedIn profile, used on the About page */

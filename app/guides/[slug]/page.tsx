@@ -1,16 +1,13 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import Footer from "../../components/Footer";
-import Header from "../../components/Header";
 import JsonLd from "../../components/JsonLd";
-import { Eyebrow, container } from "../../components/ui";
 import { articleSchema, breadcrumbSchema } from "../../schema";
 import { pageMetadata } from "../../seo";
-import ArticleBody, { Inline } from "../_components/ArticleBody";
-import GuideCta from "../_components/GuideCta";
+import Link from "next/link";
+import { notFound } from "next/navigation";
 import { formatDate, getGuide, guides } from "../_content/guides";
-
+import Glyph from "../../_kit/Glyph";
+import { bleed, C, Card, CtaBand, h2, Label, Ruled, split, wrap } from "../../_kit/kit";
+import ArticleBody, { Inline } from "../_components/ArticleBody";
 
 export function generateStaticParams() {
   return guides.map((g) => ({ slug: g.slug }));
@@ -30,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   });
 }
 
-export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function TrialGuidePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const g = getGuide(slug);
   if (!g) notFound();
@@ -38,7 +35,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const related = g.related.map((s) => getGuide(s)).filter((x) => x !== undefined);
 
   return (
-    <main>
+    <>
       <JsonLd
         data={[
           breadcrumbSchema([
@@ -49,93 +46,93 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           articleSchema({ title: g.h1, description: g.description, path, published: g.published, modified: g.updated }),
         ]}
       />
-      <div className="px-4 pt-4">
-        <Header active="None" />
-      </div>
-
-      <article className="mx-auto w-full max-w-[720px] px-5 pb-10 pt-12 md:pt-16">
-        <nav aria-label="Breadcrumb" className="mb-6 text-[14px] text-muted">
-          <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <li>
-              <Link href="/" className="hover:text-ink hover:underline">Home</Link>
-            </li>
-            <li aria-hidden>/</li>
-            <li>
-              <Link href="/guides" className="hover:text-ink hover:underline">Guides</Link>
-            </li>
-            <li aria-hidden>/</li>
-            <li aria-current="page" className="text-ink">{g.title.replace(" | CACwise", "")}</li>
-          </ol>
-        </nav>
-
-        <header className="flex flex-col gap-4">
-          <Eyebrow>
-            Guide · {g.readingMinutes} min read
-          </Eyebrow>
-          <h1 className="text-balance font-display text-[clamp(30px,5.4vw,46px)] font-extrabold leading-[1.1] tracking-[-1.2px] text-ink">
-            {g.h1}
-          </h1>
-          <p className="text-[18px] leading-[1.6] text-secondary sm:text-[20px]">{g.description}</p>
-          <p className="text-[14px] text-muted">
-            By CACwise · Updated <time dateTime={g.updated}>{formatDate(g.updated)}</time>
-          </p>
+      <article>
+        <header className={bleed}>
+          <div className="grid md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+            <div className="h-[200px] overflow-hidden md:h-auto md:min-h-[460px]">
+              <Glyph shape="rise" palette="mono" rows={80} />
+            </div>
+            <div className="flex min-w-0 flex-col justify-end gap-5 py-8 md:pl-5">
+              <nav aria-label="Breadcrumb">
+                <ol className="font-mono-site flex flex-wrap gap-x-2 text-[12px] uppercase">
+                  <li><Link href="/" className="hover:underline">Home</Link></li>
+                  <li aria-hidden>/</li>
+                  <li><Link href="/guides" className="hover:underline">Guides</Link></li>
+                  <li aria-hidden>/</li>
+                  <li aria-current="page">{g.readingMinutes} min read</li>
+                </ol>
+              </nav>
+              <h1 className="max-w-[760px] text-[38px] leading-[1.03] tracking-[-0.03em] md:text-[62px]">{g.h1}</h1>
+              <p className="text-[14px] text-[#555]">
+                By CACwise · Updated <time dateTime={g.updated}>{formatDate(g.updated)}</time>
+              </p>
+            </div>
+          </div>
         </header>
 
-        <aside className="mt-8 rounded-[20px] border border-line bg-white p-5 card-shadow sm:p-6" aria-labelledby="takeaways">
-          <h2 id="takeaways" className="font-display text-[19px] font-bold text-ink">
-            Key takeaways
-          </h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-[16px] leading-[1.6] text-body marker:text-brand">
-            {g.takeaways.map((t, i) => (
-              <li key={i} className="pl-1">
-                <Inline text={t} />
-              </li>
-            ))}
-          </ul>
-        </aside>
+        <Ruled label="Summary">
+          <div className={split}>
+            <p className="max-w-[420px] text-[24px] leading-[1.25] md:text-[30px]">{g.description}</p>
+            <aside aria-labelledby="takeaways" className="max-w-[680px]">
+              <h2 id="takeaways" className="border-b border-black/30 pb-4 text-[20px]">Key takeaways</h2>
+              <ol>
+                {g.takeaways.map((t, i) => (
+                  <li key={i} className="grid grid-cols-[64px_1fr] gap-4 border-b border-black/30 py-4">
+                    <span aria-hidden className="text-[30px] leading-none">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="text-[15px] leading-[1.6]">
+                      <Inline text={t} />
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </aside>
+          </div>
+        </Ruled>
 
-        <nav aria-label="Table of contents" className="mt-6 rounded-[20px] bg-surface-muted p-5 sm:p-6">
-          <p className="font-display text-[17px] font-bold text-ink">In this guide</p>
-          <ol className="mt-3 space-y-1.5 text-[15.5px] leading-[1.5]">
-            {g.sections.map((s) => (
-              <li key={s.id}>
-                <a href={`#${s.id}`} className="text-body underline decoration-line underline-offset-[3px] hover:text-ink hover:decoration-ink">
-                  {s.heading}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </nav>
-
-        <div className="mt-12">
-          <ArticleBody sections={g.sections} />
+        <div className={`${wrap} py-8`}>
+          <div className={split}>
+            <nav aria-label="Table of contents" className="self-start md:sticky md:top-24">
+              <Label className="mb-3">In this guide</Label>
+              <ol className="max-w-[380px]">
+                {g.sections.map((s) => (
+                  <li key={s.id} className="border-b border-black/30 first:border-t">
+                    <a href={`#${s.id}`} className="block py-3 text-[15px] leading-[1.4] hover:bg-[#f5f7f9]">
+                      {s.heading}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <div className="min-w-0 max-w-[720px]">
+              <ArticleBody sections={g.sections} />
+            </div>
+          </div>
         </div>
       </article>
 
-      <div className="mx-auto w-full max-w-[720px] px-5 pb-10">
-        <GuideCta />
-      </div>
-
-      <section className={`${container} pb-20 pt-6`} aria-labelledby="related">
-        <h2 id="related" className="font-display text-[26px] font-extrabold tracking-[-0.8px] text-ink sm:text-[32px]">
-          Related guides
-        </h2>
-        <ul className="mt-6 grid gap-5 md:grid-cols-3">
-          {related.map((r) => (
+      <Ruled label="Further reading">
+        <h2 className={`${h2} mb-10`}>Related guides</h2>
+        <ul className="grid gap-x-3 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((r, i) => (
             <li key={r.slug}>
-              <Link
+              <Card
                 href={`/guides/${r.slug}`}
-                className="lift card-shadow flex h-full flex-col gap-2 rounded-[20px] border border-line bg-white p-5"
-              >
-                <span className="text-[13px] font-semibold uppercase tracking-[1.2px] text-muted">{r.readingMinutes} min read</span>
-                <span className="font-display text-[19px] font-bold leading-[1.3] text-ink">{r.h1}</span>
-                <span className="mt-auto pt-2 text-[15px] font-semibold text-brand-hover">Read the guide →</span>
-              </Link>
+                title={r.h1}
+                sub={`${r.readingMinutes} min read`}
+                text={r.summary}
+                shape={(["funnel", "bloom", "wave"] as const)[i % 3]}
+                palette={(["warm", "lilac", "sage"] as const)[i % 3]}
+                bar={i % 2 ? C.lilac : C.orange}
+              />
             </li>
           ))}
         </ul>
-      </section>
-      <Footer />
-    </main>
+      </Ruled>
+
+      <CtaBand title="Want us to fix this in your account?" lead="A free 20-point audit of your ads, tracking and landing page, yours to keep even if you never hire us." />
+    </>
   );
 }
+
+// Slugs are prerendered; allow an unknown one to block instead of requiring a loading shell.
+export const instant = false;

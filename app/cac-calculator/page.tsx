@@ -1,10 +1,9 @@
-import Link from "next/link";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
 import JsonLd from "../components/JsonLd";
-import { AuditButton, container } from "../components/ui";
-import { breadcrumbSchema, faqSchema, ORG_ID } from "../schema";
 import { pageMetadata } from "../seo";
+import { breadcrumbSchema, faqSchema, ORG_ID } from "../schema";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Banner, CtaBand, Faq, h2, Label, Ruled, split, Title, wrap } from "../_kit/kit";
 import Calculator from "./Calculator";
 
 export const metadata = pageMetadata({
@@ -61,13 +60,13 @@ const appSchema = {
   provider: { "@type": "Organization", "@id": ORG_ID, name: "CACwise" },
 };
 
-const link = "font-medium text-brand-hover underline underline-offset-2 hover:text-ink";
-const h3 = "font-display text-[20px] font-bold tracking-[-0.4px] text-ink";
-const p = "text-[17px] leading-[1.7] text-body";
+const link = "font-medium text-black underline decoration-[#fd7140] decoration-2 underline-offset-[3px] hover:bg-[#f5f7f9]";
+const h3 = "text-[23px] leading-[1.3]";
+const p = "text-[17px] leading-[1.75] text-[#333]";
 
-export default function CacCalculatorPage() {
+export default function TrialCacCalculatorPage() {
   return (
-    <main>
+    <>
       <JsonLd
         data={[
           breadcrumbSchema([
@@ -78,45 +77,27 @@ export default function CacCalculatorPage() {
           appSchema,
         ]}
       />
+      <Banner shape="rise" palette="mono" className="h-[160px] md:h-[max(240px,12vw)]" />
+      <Title
+        note="Enter your spend, customers and margins to see your blended CAC, your break-even CAC and whether each new customer pays for itself."
+        title="CAC calculator: work out your customer acquisition cost"
+        foot={<Label>Free tool</Label>}
+      />
 
-      <section className="relative overflow-hidden bg-canvas px-5 pb-12 pt-4 lg:pb-[72px] xl:px-[160px]">
-        <div
-          aria-hidden
-          className="absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(ellipse 160px 90px at 0% 100%, rgba(213,213,145,0.9), rgba(213,213,145,0) 70%), radial-gradient(ellipse 150px 80px at 100% 0%, rgba(212,231,233,0.75), rgba(212,231,233,0) 75%)",
-          }}
-        />
-        <Header active="None" />
-        <div className="relative mx-auto mt-10 flex max-w-[860px] flex-col items-start gap-4 lg:mt-[64px] lg:items-center lg:text-center">
-          <p className="eyebrow">Free tool</p>
-          <h1 className="font-display text-[clamp(32px,6vw,56px)] font-extrabold leading-[1.06] tracking-[-1.7px] text-ink [text-wrap:balance]">
-            CAC calculator: work out your customer acquisition cost
-          </h1>
-          <p className="max-w-[700px] text-[17px] leading-[1.6] text-body sm:text-[19px]">
-            Enter your spend, customers and margins to see your blended CAC, your break-even CAC and whether each new
-            customer pays for itself.
-          </p>
-        </div>
+      <section className={`${wrap} py-8`}>
+        <Calculator />
       </section>
 
-      <section className="px-5 pb-16 lg:pb-[88px]">
-        <div className={container}>
-          <Calculator />
-        </div>
-      </section>
-
-      <section className="bg-white px-5 py-16 lg:py-[88px]">
-        <article className="mx-auto flex w-full max-w-[760px] flex-col gap-5">
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)]">What is customer acquisition cost (CAC)?</h2>
+      <Ruled label="The basics">
+        <article className="flex w-full max-w-[720px] flex-col gap-5 md:ml-[42%] md:w-[58%]">
+          <h2 className="text-[28px] leading-[1.2] tracking-[-0.5px] md:text-[36px]">What is customer acquisition cost (CAC)?</h2>
           <p className={p}>
             Customer acquisition cost is what you spend to win one new customer. It covers ad spend plus the other
             costs of getting that customer, such as agency fees, creative production and marketing tools. It is the
             number that tells you whether your marketing is a business or a hobby.
           </p>
 
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)] mt-6">How to calculate CAC</h2>
+          <h2 className="mt-8 text-[28px] leading-[1.2] tracking-[-0.5px] md:text-[36px]">How to calculate CAC</h2>
           <p className={p}>
             The formula is simple: CAC = (ad spend + other acquisition costs) / new customers. Use the same time period
             for both sides, and count first-time buyers only.
@@ -134,22 +115,22 @@ export default function CacCalculatorPage() {
             funding a $60 gap up front. That gap is why cash flow matters as much as the ratio.
           </p>
 
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)] mt-6">CAC vs LTV vs break-even CAC vs ROAS</h2>
+          <h2 className="mt-8 text-[28px] leading-[1.2] tracking-[-0.5px] md:text-[36px]">CAC vs LTV vs break-even CAC vs ROAS</h2>
           <p className={p}>These four numbers are often mixed up. Each answers a different question.</p>
-          <ul className="flex list-disc flex-col gap-2 pl-6 text-[17px] leading-[1.65] text-body">
+          <ul className="flex list-[square] flex-col gap-2 pl-6 marker:text-[#fd7140] text-[17px] leading-[1.65] text-[#333]">
             <li>
-              <strong className="text-ink">CAC</strong> is what you pay to win a customer.
+              <strong className="text-black">CAC</strong> is what you pay to win a customer.
             </li>
             <li>
-              <strong className="text-ink">LTV</strong> (lifetime value) is the gross profit a customer brings over
+              <strong className="text-black">LTV</strong> (lifetime value) is the gross profit a customer brings over
               their relationship with you. Use gross profit, not revenue.
             </li>
             <li>
-              <strong className="text-ink">Break-even CAC</strong> is the highest CAC you can afford. It is gross
+              <strong className="text-black">Break-even CAC</strong> is the highest CAC you can afford. It is gross
               profit per customer over the window you care about.
             </li>
             <li>
-              <strong className="text-ink">ROAS</strong> is revenue divided by ad spend. It ignores margin and
+              <strong className="text-black">ROAS</strong> is revenue divided by ad spend. It ignores margin and
               whether the buyer was new.
             </li>
           </ul>
@@ -161,7 +142,7 @@ export default function CacCalculatorPage() {
             goes deeper.
           </p>
 
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)] mt-6">Why CAC rises over time</h2>
+          <h2 className="mt-8 text-[28px] leading-[1.2] tracking-[-0.5px] md:text-[36px]">Why CAC rises over time</h2>
           <p className={p}>
             CAC rarely climbs for one reason. Common causes are audience saturation as you scale, creative fatigue,
             more competition pushing up auction prices, and broken or incomplete tracking that makes the algorithm
@@ -170,18 +151,18 @@ export default function CacCalculatorPage() {
             so judge a rise against your own history and your own break-even.
           </p>
 
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)] mt-6">6 ways to lower your CAC</h2>
-          <ol className="flex list-decimal flex-col gap-3 pl-6 text-[17px] leading-[1.65] text-body">
+          <h2 className="mt-8 text-[28px] leading-[1.2] tracking-[-0.5px] md:text-[36px]">6 ways to lower your CAC</h2>
+          <ol className="flex list-decimal flex-col gap-3 pl-6 text-[17px] leading-[1.65] text-[#333]">
             <li>
-              <strong className="text-ink">Fix tracking first.</strong> Server-side events and clean conversion data
+              <strong className="text-black">Fix tracking first.</strong> Server-side events and clean conversion data
               help Meta and Google find real buyers.
             </li>
             <li>
-              <strong className="text-ink">Ship new creative every week.</strong> Fresh angles beat fatigue, and
+              <strong className="text-black">Ship new creative every week.</strong> Fresh angles beat fatigue, and
               testing finds the hooks that cut cost per customer.
             </li>
             <li>
-              <strong className="text-ink">Improve conversion rate.</strong> Faster pages, clearer offers and
+              <strong className="text-black">Improve conversion rate.</strong> Faster pages, clearer offers and
               simpler checkouts lower CAC without touching the ads. Our{" "}
               <Link href="/studio" className={link}>
                 studio team builds websites and landing pages
@@ -189,15 +170,15 @@ export default function CacCalculatorPage() {
               for exactly this.
             </li>
             <li>
-              <strong className="text-ink">Tighten campaign structure.</strong> Consolidate fragmented ad sets and cut
+              <strong className="text-black">Tighten campaign structure.</strong> Consolidate fragmented ad sets and cut
               spend that only retargets people who would have bought anyway.
             </li>
             <li>
-              <strong className="text-ink">Raise average order value.</strong> Bundles and thresholds spread the same
+              <strong className="text-black">Raise average order value.</strong> Bundles and thresholds spread the same
               acquisition cost over a bigger first order.
             </li>
             <li>
-              <strong className="text-ink">Lift repeat purchases.</strong> Email, WhatsApp and retention offers raise
+              <strong className="text-black">Lift repeat purchases.</strong> Email, WhatsApp and retention offers raise
               break-even CAC even when the CAC itself stays flat.
             </li>
           </ol>
@@ -213,35 +194,23 @@ export default function CacCalculatorPage() {
             tackle each of these.
           </p>
 
-          <h2 className="h2 !text-[clamp(28px,4.5vw,40px)] mt-6">CAC calculator FAQ</h2>
-          <div className="flex flex-col gap-3">
-            {faqs.map((f) => (
-              <div key={f.q} className="rounded-[20px] border border-[rgba(18,18,18,0.04)] bg-canvas p-5 sm:p-6">
-                <h3 className={h3}>{f.q}</h3>
-                <p className="mt-2 text-[16px] leading-[1.65] text-body">{f.a}</p>
-              </div>
-            ))}
-          </div>
-          <p className={`${p} mt-2`}>
-            Not sure how to read your result? <Link href="/book-call" className={link}>Book a free audit call</Link>{" "}
-            and we will go through your numbers with you.
-          </p>
         </article>
-      </section>
+      </Ruled>
 
-      <section className="px-5 py-16 lg:py-[88px]">
-        <div className={`${container} flex flex-col items-start gap-5 md:items-center md:text-center`}>
-          <h2 className="h2 max-w-[700px]">Ready to bring your CAC down?</h2>
-          <p className="max-w-[600px] text-[17px] leading-[1.6] text-body">
-            Get a free audit of your tracking, creative and campaigns from a founder-led team.
-          </p>
-          <AuditButton arrow className="px-6 py-4 text-[16px]">
-            Get my free audit
-          </AuditButton>
+      <Ruled label="FAQ">
+        <div className={split}>
+          <h2 className={h2}>CAC calculator FAQ</h2>
+          <div>
+            <Faq items={faqs} />
+            <p className={`${p} mt-8`}>
+              Not sure how to read your result? <Link href="/book-call" className={link}>Book a free audit call</Link>{" "}
+              and we will go through your numbers with you.
+            </p>
+          </div>
         </div>
-      </section>
+      </Ruled>
 
-      <Footer />
-    </main>
+      <CtaBand title="Ready to bring your CAC down?" lead="Get a free audit of your tracking, creative and campaigns from a founder-led team." />
+    </>
   );
 }

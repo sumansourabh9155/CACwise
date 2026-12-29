@@ -1,3 +1,4 @@
+import { adSpendOptions } from "../../lib/adSpend";
 import { site } from "../../site";
 
 /**
@@ -41,6 +42,9 @@ export async function POST(request: Request) {
   const name = clean(data.name, 100);
   const email = clean(data.email, 200);
   const message = clean(data.message, 4000);
+  // Optional here because the live form doesn't ask for these yet.
+  const website = clean(data.website, 200).replace(/[\r\n]+/g, " ");
+  const adSpend = adSpendOptions.find((o) => o === data.adSpend);
   if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return Response.json({ error: "invalid" }, { status: 400 });
   }
@@ -58,8 +62,8 @@ export async function POST(request: Request) {
       from: process.env.CONTACT_FROM ?? `CACwise <onboarding@resend.dev>`,
       to: [process.env.CONTACT_TO ?? site.email],
       reply_to: email,
-      subject: `CACwise enquiry from ${name.replace(/[\r\n]+/g, " ")}`,
-      text: `${message}\n\n—\n${name}\n${email}`,
+      subject: `CACwise enquiry from ${name.replace(/[\r\n]+/g, " ")}${adSpend ? ` (${adSpend})` : ""}`,
+      text: [message, "", "—", name, email, ...(website ? [`Website: ${website}`] : []), ...(adSpend ? [`Monthly ad spend: ${adSpend}`] : [])].join("\n"),
     }),
   });
 
