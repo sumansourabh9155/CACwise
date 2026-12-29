@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CACwise: 3 free clients post (1080x1350)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:#0d0d0d;color:#f2f2f0;font-family:"Inter Tight",sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{height:92px;display:flex;font-size:28px;flex:none}
+.logo{display:flex;align-items:center;gap:14px;padding:0 34px 0 48px;font-size:42px;letter-spacing:-.04em}
+.logo img{width:42px}
+.spots{flex:1;background:#cfaafe;color:#0d0d0d;display:flex;align-items:center;justify-content:flex-end;padding:0 48px;font-weight:500;font-size:30px}
+.art{position:relative;height:558px;flex:none;background:#fd7140;color:#0d0d0d}
+.art svg{position:absolute;inset:0}
+h1{position:absolute;left:504px;top:50%;transform:translateY(-50%);font-weight:500;font-size:136px;line-height:.96;letter-spacing:-.045em;white-space:nowrap}
+main{flex:1;padding:14px 48px 0;display:flex;flex-direction:column}
+li{list-style:none;display:grid;grid-template-columns:1fr auto;align-items:center;padding:27px 0 28px;border-bottom:1px solid #4a4a47}
+ul{padding:0}
+h2{font-weight:500;font-size:48px;line-height:1.08;letter-spacing:-.03em}
+li p{font-size:28px;line-height:1.3;color:#bdbbb5;margin-top:5px}
+li b{font-weight:500;font-size:48px;letter-spacing:-.03em;color:#fd7140}
+.note{margin:auto 0;font-size:32px;color:#f2f2f0}
+.cta{height:116px;flex:none;background:#fd7140;color:#0d0d0d;display:flex;align-items:center;justify-content:space-between;padding:0 48px;font-size:42px;font-weight:500;letter-spacing:-.025em}
+</style></head><body>
+<header><div class="logo"><img src="../public/img/mark-v2.svg" alt="">CACwise</div><div class="spots">Only 3 spots</div></header>
+<section class="art"><svg id="g" width="1080" height="558"></svg><h1>clients.<br>30 days.<br>No fee.</h1></section>
+<main><ul>
+<li><div><h2>We run your ads</h2><p>Meta + Google, with 8+ new creatives a month</p></div><b>Free</b></li>
+<li><div><h2>We manage your social media</h2><p>Posts and Reels, planned and made for you</p></div><b>Free</b></li>
+<li><div><h2>We audit your website</h2><p>What’s losing you customers, and how to fix it</p></div><b>Free</b></li>
+</ul><p class="note">You only pay your ad spend.</p></main>
+<div class="cta"><span>Claim your free spot<svg width="30" height="30" viewBox="0 0 30 30" style="margin-left:22px" fill="none" stroke="#0d0d0d" stroke-width="4"><path d="M4 26L25 5M8 5h17v17"/></svg></span><span>cacwise.com</span></div>
+<script>
+// Same four-level pixel pattern as app/_kit/Glyph.tsx, sampled from a "3".
+document.fonts.load('700 100px "Inter Tight"','3').then(()=>{
+  const S=18,W=60,H=31,k=10,c=document.createElement('canvas');c.width=W*k;c.height=H*k;
+  const x=c.getContext('2d',{willReadFrequently:true});x.font=`700 ${33*k}px "Inter Tight"`;
+  const m=x.measureText('3'),h=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent;
+  x.fillText('3',2.7*k+m.actualBoundingBoxLeft,(H*k-h)/2+m.actualBoundingBoxAscent);
+  const d=x.getImageData(0,0,W*k,H*k).data,on=[];
+  for(let r=0;r<H;r++)for(let q=0;q<W;q++){let n=0;for(let a=0;a<k;a++)for(let b=0;b<k;b++)n+=d[((r*k+a)*W*k+q*k+b)*4+3]>127;if(n>k*k/2)on.push([q,r])}
+  const fill=['','#fd7140','#fd8a62','#cfaafe'],mark=['#cfaafe','#cfaafe','#fd7140','#e8d6ff'],
+  P=['M5 6h2M6 5v2','M3.5 3.5l5 5M8.5 3.5l-5 5','M2 6h8M6 2v8','M4 1v10M8 1v10M1 4h10M1 8h10'],path=['','','',''];
+  for(let r=0;r<H;r++)for(let q=0;q<W;q++){
+    const t=Math.min(...on.map(([a,b])=>Math.hypot(a-q,b-r))),n=Math.sin(q*.37+r*.21)*Math.cos(r*.43-q*.11);
+    let l=t<.5?3:t<1.6?2:t<3+n*1.1?1:0;
+    if(q>26&&r>2&&r<28&&q<57)continue; // clear space behind the headline
+    path[l]+=`M${q*S} ${r*S}h${S}v${S}h-${S}z`}
+  g.innerHTML='<defs>'+P.map((p,i)=>`<pattern id="p${i}" width="${S}" height="${S}" patternUnits="userSpaceOnUse"><g transform="scale(1.5)">${i?`<rect width="12" height="12" fill="${fill[i]}"/>`:''}<path d="${p}" stroke="${mark[i]}" stroke-width="${i==3?1.6:1.8}"/></g></pattern>`).join('')+'</defs>'+path.map((p,i)=>`<path d="${p}" fill="url(#p${i})" shape-rendering="crispEdges"/>`).join('');
+});
+</script></body></html>

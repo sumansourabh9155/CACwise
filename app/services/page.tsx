@@ -37,7 +37,7 @@ const levers = [
 const terms = [
   ["A monthly fee", "Scoped to your ad spend and creative volume, in writing after your audit call."],
   ["At least 8 new creatives", "Every month. If month one’s aren’t live within 30 days, month one is free. Terms below."],
-  ["3-month minimum", "Long enough to test properly, then month to month."],
+  ["3-month minimum", "Long enough to test properly, then month to month. The 3 founding brands can leave after their free 30 days."],
   ["Ad spend", "Paid by you directly to Meta and Google."],
   ["Ownership", "You own every ad account, pixel and creative."],
 ] as const;

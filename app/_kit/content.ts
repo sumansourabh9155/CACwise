@@ -46,8 +46,8 @@ export const promises = [
   ["30 days", "Every creative delivered", "At least 8 new creatives a month. If month one’s aren’t live within 30 days, month one is free."],
   ["Fridays", "An update every week", "A 3-minute video or WhatsApp note: results, what we learned, what we test next."],
   ["100%", "Your accounts, your data", "We work inside your own Meta, Google and store accounts. Ad spend never passes through us."],
-  ["3 mo", "Then leave any month", "A 3-month minimum to test properly, then month to month."],
+  ["3 mo", "Then leave any month", "A 3-month minimum to test properly, then month to month. The 3 founding brands can leave after their free 30 days."],
 ] as const;
 
 /** The founding offer, worded the same way everywhere in this design. */
-export const offerLine = "3 brands get 90 days with no management fee";
+export const offerLine = "3 brands get 30 days with no management fee";

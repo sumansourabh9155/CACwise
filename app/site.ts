@@ -28,5 +28,5 @@ export const site = {
 export const offer = {
   spots: 3,
   spotsText: "3 no-fee project places this month",
-  period: "90 days",
+  period: "30 days",
 };
