@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { faqItems } from "./components/faq-data";
 import { offer } from "./site";
+import Logo from "./_kit/Logo";
 import { Banner, ButtonLink, C, Card, Chapter, CtaBand, Faq, h2, Label, Numbered, Ruled, split, Stats, Title, bleed } from "./_kit/kit";
 import { fixes, offerLine, promises } from "./_kit/content";
 
@@ -22,7 +23,7 @@ const channels = [
   ["LinkedIn Ads", "linkedin"],
   ["GA4", "googleanalytics"],
   ["Shopify", "shopify"],
-  ["WooCommerce", "woocommerce"],
+  ["Amazon Ads", "amazon"],
 ] as const;
 
 const leaks = [
@@ -71,16 +72,8 @@ export default function TrialHome() {
         <ul className="flex flex-wrap items-center gap-x-10 gap-y-4 py-2 text-[18px] xl:justify-between">
           {channels.map(([name, logo]) => (
             <li key={name} className="flex items-center gap-2.5">
-              {/* eslint-disable @next/next/no-img-element */}
-              {logo === "woocommerce" ? (
-                // This file is the wordmark, so it stands in for the written name.
-                <img src={`/img/logos/${logo}.svg`} alt={name} width={108} height={22} />
-              ) : (
-                <>
-                  <img src={`/img/logos/${logo}.svg`} alt="" width={24} height={24} />
-                  {name}
-                </>
-              )}
+              <Logo name={logo} width={24} height={24} />
+              {name}
             </li>
           ))}
         </ul>

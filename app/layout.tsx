@@ -64,7 +64,8 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-IN" className={`${sans.variable} ${mono.variable} antialiased`}>
-      <body className="min-h-screen bg-white text-[#0d0d0d] [font-family:var(--font-site),sans-serif] [&_.font-mono-site]:[font-family:var(--font-site-mono),monospace] [&_h1]:[font-family:inherit] [&_h1]:font-medium [&_h2]:[font-family:inherit] [&_h2]:font-medium [&_h3]:[font-family:inherit] [&_h3]:font-medium">
+      {/* Extensions such as Grammarly add attributes to <body> before React loads. This ignores that, on this tag only. */}
+      <body suppressHydrationWarning className="min-h-screen bg-white text-[#0d0d0d] [font-family:var(--font-site),sans-serif] [&_.font-mono-site]:[font-family:var(--font-site-mono),monospace] [&_h1]:[font-family:inherit] [&_h1]:font-medium [&_h2]:[font-family:inherit] [&_h2]:font-medium [&_h3]:[font-family:inherit] [&_h3]:font-medium">
         <Header />
         <main>{children}</main>
         <Footer />
